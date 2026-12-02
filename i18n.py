@@ -114,6 +114,9 @@ UI = {
 
 
 UI.update({
+    "ai_test": ("測試 AI 連線", "Test AI connection"),
+    "ai_test_ok": ("✅ 連線成功，用了 {s:.1f} 秒。", "✅ Connected in {s:.1f} s."),
+    "ai_test_fail": ("❌ 連線失敗：{e}", "❌ Connection failed: {e}"),
     "nl_title": ("✨ 用一句話描述你自己，AI 幫你填表", "✨ Describe yourself in a sentence and let AI fill in the form"),
     "nl_placeholder": ("例：我是臺大電機系大三，家裡是低收入戶，戶籍在高雄", "e.g. I am an international student planning to study a master's in Taiwan"),
     "nl_btn": ("幫我填表", "Fill the form for me"),

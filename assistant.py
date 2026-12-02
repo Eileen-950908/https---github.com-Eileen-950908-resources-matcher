@@ -4,6 +4,7 @@ import json
 import re
 import urllib.request
 
+import llm
 import ntu
 from advisor import collect_docs, est_range, money, name_of, pick, reasons_text
 import status as S
@@ -112,16 +113,8 @@ def parse_rules(text):
 
 
 # ====================== AI 解析 ======================
-def ollama_chat(messages, model="qwen2.5:7b", json_mode=False, timeout=120, temperature=0.2):
-    body = {"model": model, "stream": False, "messages": messages, "options": {"temperature": temperature}}
-    if json_mode:
-        body["format"] = "json"
-    req = urllib.request.Request(OLLAMA_URL, data=json.dumps(body).encode("utf-8"), headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return json.loads(resp.read())["message"]["content"].strip() or None
-    except Exception:
-        return None
+def ollama_chat(messages, model="qwen2.5:7b", json_mode=False, timeout=300, temperature=0.2):
+    return llm.chat(messages, model=model, json_mode=json_mode, timeout=max(timeout, 300), temperature=temperature)
 
 
 def profile_prompt(text):

@@ -4,6 +4,7 @@
 import json
 import urllib.request
 
+import llm
 import status as S
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
@@ -293,20 +294,8 @@ def build_prompt(open_items, closed_items, profile, lang):
     )
 
 
-def llm_plan(open_items, closed_items, profile, lang, model="qwen2.5:7b", timeout=90):
-    body = json.dumps({
-        "model": model,
-        "messages": [{"role": "user", "content": build_prompt(open_items, closed_items, profile, lang)}],
-        "stream": False,
-        "options": {"temperature": 0.3},
-    }).encode("utf-8")
-    req = urllib.request.Request(OLLAMA_URL, data=body, headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            text = json.loads(resp.read())["message"]["content"].strip()
-        return text or None
-    except Exception:
-        return None
+def llm_plan(open_items, closed_items, profile, lang, model="qwen2.5:7b", timeout=300):
+    return llm.chat([{"role": "user", "content": build_prompt(open_items, closed_items, profile, lang)}], model=model, timeout=timeout, temperature=0.3)
 
 
 def make_plan(result, profile, lang, use_llm=False, model="qwen2.5:7b"):

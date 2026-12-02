@@ -5,6 +5,7 @@ from pathlib import Path
 import streamlit as st
 
 import assistant as A
+import llm
 import status as S
 import whatif as W
 from advisor import est_range, make_plan, money, name_of, pick, reasons_text
@@ -36,6 +37,15 @@ st.write(t("intro", lang))
 with st.sidebar:
     use_llm = st.toggle(t("ai_toggle", lang), value=False, key="use_llm")
     model = st.text_input(t("model_label", lang), value="qwen2.5:7b", key="model")
+    if st.button(t("ai_test", lang), key="ai_ping"):
+        with st.spinner("…"):
+            ok, secs, msg = llm.ping(model)
+        if ok:
+            st.success(t("ai_test_ok", lang, s=secs))
+        else:
+            st.error(t("ai_test_fail", lang, e=msg))
+            if llm.hint(msg, lang):
+                st.caption(llm.hint(msg, lang))
     today = st.date_input(t("sim_today", lang), value=date.today(), key="sim_today")
 
 annotated = [S.annotate(r, today) for r in resources]
@@ -256,7 +266,7 @@ if "saved_profile" in st.session_state:
         ap = st.session_state.get("ai_plan")
         if ap and ap["sig"] == sig:
             st.markdown(ap["text"])
-            st.caption(t("ai_used", lang) if ap["source"] == "llm" else t("ai_fallback", lang))
+            st.caption(t("ai_used", lang) if ap["source"] == "llm" else t("ai_fallback", lang) + (f"（{llm.LAST['error']}）" if llm.LAST.get("error") else ""))
         else:
             st.markdown(tpl)
             st.caption(t("plan_tpl_note", lang))
@@ -307,7 +317,9 @@ if "saved_profile" in st.session_state:
                 with st.spinner(t("plan_spinner", lang)):
                     ans, bad = A.answer(question.strip(), [(h[0], h[1]) for h in history], matched, profile, lang, model)
                 if ans is None:
-                    st.error(t("chat_fail", lang))
+                    st.error(t("chat_fail", lang) + (f"\n\n{llm.LAST['error']}" if llm.LAST.get("error") else ""))
+                    if llm.hint(llm.LAST.get("error"), lang):
+                        st.caption(llm.hint(llm.LAST.get("error"), lang))
                 else:
                     history.insert(0, (question.strip(), ans, bad))
         for qn, an, bad in history:
