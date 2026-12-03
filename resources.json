@@ -465,7 +465,9 @@
         "前學期成績平均 60 分以上（新生與轉學生不計）",
         "利息所得 2 萬元以下、不動產公告現值 650 萬元以內",
         "需具本國籍，且非延修生"
-      ]
+      ],
+      "min_score": 60,
+      "score_strict": true
     },
     "closed": true,
     "note": "115 學年度多數學校已於 10 月中前截止",
@@ -533,7 +535,9 @@
         "前學期成績平均 60 分以上（新生與轉學生不計）",
         "利息所得 2 萬元以下、不動產公告現值 650 萬元以內",
         "需具本國籍，且非在職專班"
-      ]
+      ],
+      "min_score": 60,
+      "score_strict": true
     },
     "closed": true,
     "note": "115 學年度多數學校已於 10 月中前截止",
@@ -601,7 +605,9 @@
       "manual_review": [
         "前一學期成績需達 60 分（獎學金需 70 分）",
         "延長修業年限、在職專班、進修部不適用"
-      ]
+      ],
+      "min_score": 60,
+      "score_strict": true
     },
     "closed": false,
     "name_en": "Council of Indigenous Peoples Scholarship for College Students",
@@ -644,7 +650,9 @@
       "manual_review": [
         "學期平均需 80 分以上，且未受警告以上懲處",
         "碩博士班修業第三年以上、延長修業、重修補修者不得申請"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": true
     },
     "closed": true,
     "note": "115 學年第 1 學期已於 2026-10-31 截止",
@@ -692,7 +700,9 @@
       "manual_review": [
         "學業總平均 80 分以上，體育成績一般學生 70 分以上（我只讀到部分標準）",
         "碩博士班第三年起、延長修業者不得申請"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": false
     },
     "closed": false,
     "note": "申請期限我沒查到，請向新北市教育局確認",
@@ -733,7 +743,9 @@
       "manual_review": [
         "學業平均 80 分以上，無曠課，且未受小過以上處分",
         "公費生、延畢生、進修學制不適用"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": true
     },
     "closed": false,
     "note": "往年約 10/1 至 11/10 受理，今年可能已截止，請向教育局確認",
@@ -873,7 +885,9 @@
       "manual_review": [
         "前一學期成績 80 分以上且無不及格科目",
         "需低收或中低收證明，或導師證明家庭變故、家境清寒"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": true
     },
     "closed": false,
     "note": "申請期限我沒查到，請向臺中市教育局確認",
@@ -914,7 +928,9 @@
       "manual_review": [
         "清寒類：成績 60 分以上且家境清寒；優秀類：成績 75 分以上且無不及格",
         "大專一年級新生第一學期無成績證明者不得申請"
-      ]
+      ],
+      "min_score": 60,
+      "score_strict": true
     },
     "closed": false,
     "note": "115 學年第 1 學期已有轉知公告，截止日我沒查到",
@@ -972,7 +988,9 @@
       "manual_review": [
         "學期平均 80 分以上，且無曠課、記過，警告未累計三支",
         "需符合清寒資格（認定標準我沒讀到）"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": true
     },
     "closed": false,
     "note": "申請期限我沒查到，請向臺南市教育局確認",
@@ -1029,7 +1047,9 @@
       "majors": null,
       "manual_review": [
         "智育成績 75 分以上、德育成績 80 分以上"
-      ]
+      ],
+      "min_score": 75,
+      "score_strict": true
     },
     "closed": true,
     "note": "最近一次公告期間為 2025-09-22 至 10-20，是否持續辦理需確認",
@@ -1164,7 +1184,9 @@
       "manual_review": [
         "需就讀智慧農醫、綠色材料、太空科技或半導體等相關系所，且前一學期修過相關課程",
         "學期成績平均 80 分以上"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": true
     },
     "closed": true,
     "note": "115 學年第 1 學期已於 2026-10-15 截止；上學期的申請期間為 3 月，請留意",
@@ -1243,7 +1265,9 @@
         "需低收入戶證明或清寒證明",
         "前學年上下學期成績 80 分以上，且未受記過",
         "未領其他單位獎助學金，且未曾領過本獎助學金"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": true
     },
     "closed": true,
     "note": "115 年度已於 2026-09-18 截止",
@@ -1483,7 +1507,9 @@
       "manual_review": [
         "需領有臺北市低收或中低收證明，或相關清寒證明",
         "前學期學業成績 65 分以上、操行 80 分以上"
-      ]
+      ],
+      "min_score": 65,
+      "score_strict": true
     },
     "closed": true,
     "note": "最近查到的是 2024 年第 1 梯次，已截止；是否有新梯次需向基金會確認",
@@ -2178,7 +2204,9 @@
         "大四以上",
         "不適用"
       ],
-      "ntu_only": true
+      "ntu_only": true,
+      "min_gpa": 3.5,
+      "score_strict": false
     },
     "closed": false,
     "note": "2026-12-01 才開始受理，目前尚未開放。以 Email 提交 Word 格式申請表，結果預計 2027 年 2 月前通知。",
@@ -2476,7 +2504,9 @@
         "大三",
         "大四以上",
         "不適用"
-      ]
+      ],
+      "min_score": 78,
+      "score_strict": true
     },
     "closed": true,
     "note": "115 年度已於 2026-10-15 截止。",
@@ -2565,7 +2595,9 @@
         "Academic average of 65+ and no absences or discipline last semester",
         "Must meet one of: low or middle-low income, major family accident, breadwinner unable to work, receiving welfare support, or other proof of need",
         "Schools select within their quota, preferring students with no other scholarship"
-      ]
+      ],
+      "min_score": 65,
+      "score_strict": true
     },
     "closed": true,
     "note": "115 學年度已於 2026-09-30 截止；學校 10 月 23 日前送名單。",
@@ -2709,7 +2741,9 @@
         "2025/26 grades: conduct 80+, all courses passed with an average of 80+, PE 70+ (or meet the other condition, which I did not read)",
         "Your school must screen and submit your application, and its internal deadline is earlier",
         "Each student may apply for at most 2 scholarships and receive only 1; do not apply if you already hold another organization's scholarship; government-funded, Open University, credit-class and in-service students are excluded"
-      ]
+      ],
+      "min_score": 80,
+      "score_strict": false
     },
     "closed": true,
     "note": "115 學年度已於 2026-09-30 截止。",
@@ -3396,7 +3430,9 @@
         "大三",
         "大四以上"
       ],
-      "ntu_only": true
+      "ntu_only": true,
+      "min_gpa": 3.5,
+      "score_strict": true
     },
     "closed": false,
     "note": "申請時間依校友總會當年度公告，我沒查到今年的日期。",
@@ -3976,6 +4012,3071 @@
         "start": null,
         "end": "2025-09-12"
       }
+    ]
+  },
+  {
+    "id": "ntu-grad-overseas-excellent",
+    "name": "臺大研究所優秀僑生獎學金",
+    "name_en": "NTU Outstanding Overseas Chinese Graduate Student Scholarship",
+    "type": "獎學金",
+    "provider": "臺大學務處僑生及陸生輔導組",
+    "provider_en": "NTU Overseas and Mainland Chinese Student Advising Division",
+    "url": "https://ann.ch.ntu.edu.tw/post/20592/",
+    "source_label": "臺大化工系轉發的僑陸組公告",
+    "source_label_en": "NTU advising division notice reposted by the Chemical Engineering department",
+    "source_type": "reprint",
+    "extra_sources": [
+      {
+        "label": "公告內的線上申請表單",
+        "label_en": "Online form named in the notice",
+        "url": "https://forms.gle/epz2dHJ31y6rQrX68",
+        "type": "official"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-13 16:00（114-2 學期）",
+    "deadline_en": "2026-03-13 16:00 (2025/26 semester 2)",
+    "amount": "金額我沒讀到",
+    "amount_en": "Amount not read",
+    "summary": "臺大研究所優秀僑生獎學金，114-2 學期於 2026-02-25 公告，網路填表申請。金額、資格與文件我都沒讀到。",
+    "summary_en": "NTU scholarship for outstanding overseas Chinese graduate students; the 2025/26 semester-2 round was announced on 2026-02-25 with an online form. Amount, eligibility and documents not read.",
+    "conditions": {
+      "levels": [
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "僑生"
+      ],
+      "status": [
+        "已在臺就學"
+      ],
+      "ntu_only": true,
+      "manual_review": [
+        "金額、資格與文件我沒讀到，請看申請表或洽僑陸組"
+      ],
+      "manual_review_en": [
+        "Amount, eligibility and documents not read; see the form or ask the advising division"
+      ]
+    },
+    "closed": false,
+    "note": "只讀到公告，金額與資格沒讀到。",
+    "note_en": "Only the announcement was read; amount and eligibility were not.",
+    "history": [
+      {
+        "term": "114 學年第 2 學期",
+        "term_en": "2025/26 semester 2",
+        "period": "2026-02-25 公告，2026-03-13 16:00 截止",
+        "period_en": "2026-02-25 公告，2026-03-13 16:00 截止"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-02-25",
+        "end": "2026-03-13"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "02-25",
+          "end": "03-13"
+        }
+      ]
+    },
+    "pattern": "可能每學期辦一次（只看到 114-2 學期這一次）",
+    "pattern_en": "May run once per semester (only the 2025/26 semester-2 round was seen)"
+  },
+  {
+    "id": "ntu-liberal-arts-international",
+    "name": "臺大文學院國際學生獎學金",
+    "name_en": "NTU College of Liberal Arts International Student Scholarship",
+    "type": "獎學金",
+    "provider": "臺大文學院（由外文系轉知）",
+    "provider_en": "NTU College of Liberal Arts (via Dept. of Foreign Languages and Literatures)",
+    "url": "https://www.forex.ntu.edu.tw/20076/",
+    "source_label": "臺大外文系公告",
+    "source_label_en": "NTU Dept. of Foreign Languages and Literatures notice",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2026（民間整理文）",
+    "deadline": "2025-10-15（114 學年）",
+    "deadline_en": "2025-10-15 (2025/26)",
+    "amount": "金額我沒讀到",
+    "amount_en": "Amount not read",
+    "summary": "限國際學生，大學部與研究所都收件。大學部需成績單、自傳與申請表；研究所另需研究成果與研究計畫。金額與其他資格我沒讀到。",
+    "summary_en": "For international students, undergraduate and graduate. Undergraduates submit a transcript, autobiography and form; graduates also submit research results and a plan. Amount and other criteria not read.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "外國籍"
+      ],
+      "status": [
+        "已在臺就學"
+      ],
+      "ntu_only": true,
+      "colleges": [
+        "文學院"
+      ],
+      "manual_review": [
+        "金額與其他資格我沒讀到，請看公告附件"
+      ],
+      "manual_review_en": [
+        "Amount and other criteria not read; see the notice's attachments"
+      ]
+    },
+    "closed": false,
+    "note": "只讀到公告頁，金額與資格沒讀到。",
+    "note_en": "Only the notice page was read; amount and eligibility were not.",
+    "history": [
+      {
+        "term": "114 學年",
+        "term_en": "2025/26",
+        "period": "截止 2025-10-15",
+        "period_en": "截止 2025-10-15"
+      }
+    ],
+    "windows": [
+      {
+        "start": null,
+        "end": "2025-10-15"
+      }
+    ]
+  },
+  {
+    "id": "linxiongzheng-xuetian",
+    "name": "林熊徵學田獎學金",
+    "name_en": "Lin Hsiung-cheng Xuetian Scholarship",
+    "type": "獎學金",
+    "provider": "財團法人林熊徵學田基金會",
+    "provider_en": "Lin Hsiung-cheng Xuetian Foundation",
+    "url": "https://www.ta-yung.com.tw/",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "每年 9/1–9/30",
+    "deadline_en": "Every year 9/1–9/30",
+    "amount": "每名 15 萬元",
+    "amount_en": "NT$150,000 each",
+    "summary": "國內公私立大學日間部二年級以上，前一學年上下學期學業平均 85 分以上。每年 50 名。夜間部、推廣教育部與進修部不適用。",
+    "summary_en": "For day-division students in year 2 or above at Taiwanese universities, with an average of 85+ in both semesters last year. 50 awards a year. Night, continuing-education and in-service divisions excluded.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "grades": [
+        "大二",
+        "大三",
+        "大四以上"
+      ],
+      "min_score": 85,
+      "score_strict": true,
+      "manual_review": [
+        "日間部；前一學年上下學期學業平均 85 分以上；夜間部、推廣教育部、進修部不適用"
+      ],
+      "manual_review_en": [
+        "Day division; average of 85+ in both semesters last year; night, continuing-education and in-service divisions excluded"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "9/1–9/30（整理文載「每年」）",
+        "period_en": "9/1–9/30（整理文載「每年」）"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-09-01",
+        "end": "2026-09-30"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 150000,
+    "est_year_max": 150000,
+    "est_note": "每名 15 萬元",
+    "est_note_en": "NT$150,000 each",
+    "pattern": "每年 9 月 1–30 日",
+    "pattern_en": "Every year, 1–30 September"
+  },
+  {
+    "id": "pingan-scholarship",
+    "name": "平安菁英教育基金會：平安獎學金",
+    "name_en": "Ping An Elite Education Foundation: Ping An Scholarship",
+    "type": "獎學金",
+    "provider": "平安菁英教育基金會",
+    "provider_en": "Ping An Elite Education Foundation",
+    "url": "https://www.elite-well.org.tw/news-detail.php?id=50",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-10（郵戳為憑）",
+    "deadline_en": "2026-03-10 (postmark)",
+    "amount": "每學期 1.2 萬元",
+    "amount_en": "NT$12,000 per semester",
+    "summary": "大專院校在學生，家庭年所得 90 萬元（含）以下；38 歲以下，延畢生與進修部不可申請；與菁英獎學金擇一申請。每次 85 名。",
+    "summary_en": "For college students with household income of NT$900,000 or less, aged 38 or under; extended-study and in-service students excluded; apply for either this or the Elite Scholarship. 85 awards.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": 90,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "38 歲以下；延畢生及進修部學生不可申請；平安與菁英獎學金擇一申請"
+      ],
+      "manual_review_en": [
+        "Aged 38 or under; extended-study and in-service students excluded; choose either Ping An or Elite"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "2/23–3/10",
+        "period_en": "2/23–3/10"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-02-23",
+        "end": "2026-03-10"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "02-23",
+          "end": "03-10"
+        }
+      ]
+    },
+    "est_year_min": 24000,
+    "est_year_max": 24000,
+    "est_note": "每學期 1.2 萬元，以兩學期計",
+    "est_note_en": "NT$12,000 per semester, counted for two semesters",
+    "exclusive_group": "pingan-elite"
+  },
+  {
+    "id": "pingan-elite",
+    "name": "平安菁英教育基金會：菁英獎學金",
+    "name_en": "Ping An Elite Education Foundation: Elite Scholarship",
+    "type": "獎學金",
+    "provider": "平安菁英教育基金會",
+    "provider_en": "Ping An Elite Education Foundation",
+    "url": "https://www.elite-well.org.tw/news-detail.php?id=50",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-10（郵戳為憑）",
+    "deadline_en": "2026-03-10 (postmark)",
+    "amount": "大三以上每學期 8 萬；碩士每學期 12 萬；博士及博士後每學期 15 萬",
+    "amount_en": "Year 3+: NT$80,000 per semester; master's NT$120,000; doctoral and postdoc NT$150,000",
+    "summary": "大三以上、碩士、博士生；學期成績 85 分以上或班排前 20%。已領博士培育或博士研究獎學金者不適用；38 歲以下，延畢生與進修部不可申請；與平安獎學金擇一。",
+    "summary_en": "For students in year 3 or above, master's and doctoral students, with a semester average of 85+ or a top-20% class rank. Not open to holders of doctoral training or research scholarships; aged 38 or under; extended-study and in-service students excluded; choose either this or the Ping An Scholarship.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "grades": [
+        "大三",
+        "大四以上",
+        "不適用"
+      ],
+      "min_score": 85,
+      "score_strict": false,
+      "manual_review": [
+        "學期成績 85 分以上或班排前 20%",
+        "38 歲以下；延畢生及進修部學生不可申請；已領博士培育或博士研究獎學金者不適用；與平安獎學金擇一"
+      ],
+      "manual_review_en": [
+        "Semester average 85+ or top 20% of class",
+        "Aged 38 or under; extended-study and in-service students excluded; not for holders of doctoral training/research scholarships; choose either this or Ping An"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "2/23–3/10",
+        "period_en": "2/23–3/10"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-02-23",
+        "end": "2026-03-10"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "02-23",
+          "end": "03-10"
+        }
+      ]
+    },
+    "est_by_level": {
+      "大學": [
+        160000,
+        160000
+      ],
+      "碩士": [
+        240000,
+        240000
+      ],
+      "博士": [
+        300000,
+        300000
+      ]
+    },
+    "est_note": "以每年兩學期計",
+    "est_note_en": "Counted for two semesters a year",
+    "exclusive_group": "pingan-elite"
+  },
+  {
+    "id": "eclat-foundation",
+    "name": "儒鴻教育基金會獎助學金",
+    "name_en": "Eclat Education Foundation Scholarship",
+    "type": "獎學金",
+    "provider": "儒鴻教育基金會",
+    "provider_en": "Eclat Education Foundation",
+    "url": "https://www.eclat.com.tw/foundation/",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-31",
+    "deadline_en": "2026-03-31",
+    "amount": "每名 10 萬元，45 名",
+    "amount_en": "NT$100,000 each, 45 awards",
+    "summary": "大專或碩士二年級（含）以下在學生；需有英檢成績（如全民英檢中高級複試、多益 750、托福 iBT 90、雅思 6.5）；近兩學期操行 80 分以上或班排前 30%；未領其他獎助學金。清寒或特殊境遇學生另附證明。",
+    "summary_en": "For college or master's year 2 and below. Needs an English test score (e.g. GEPT upper-intermediate, TOEIC 750, TOEFL iBT 90, IELTS 6.5); conduct 80+ or top 30% for the last two semesters; no other scholarship. Hardship students attach proof.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "需有英檢成績（全民英檢中高級複試以上、多益 750、托福 iBT 90 或雅思 6.5）",
+        "近兩學期操行 80 分以上或班排前 30%；未領其他獎助學金",
+        "大專或碩士二年級（含）以下"
+      ],
+      "manual_review_en": [
+        "Needs an English test score (GEPT upper-intermediate, TOEIC 750, TOEFL iBT 90 or IELTS 6.5)",
+        "Conduct 80+ or top 30% for the last two semesters; no other scholarship",
+        "College or master's year 2 and below"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "3/1–3/31",
+        "period_en": "3/1–3/31"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-03-01",
+        "end": "2026-03-31"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-01",
+          "end": "03-31"
+        }
+      ]
+    },
+    "est_year_min": 100000,
+    "est_year_max": 100000,
+    "est_note": "每名 10 萬元",
+    "est_note_en": "NT$100,000 each"
+  },
+  {
+    "id": "hsingtian-gifted",
+    "name": "行天宮資優學生長期培育獎助學金",
+    "name_en": "Hsing Tian Kong Long-term Gifted Student Scholarship",
+    "type": "獎學金",
+    "provider": "行天宮",
+    "provider_en": "Hsing Tian Kong",
+    "url": "https://www.ht.org.tw/religion177.htm",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "下學期至 2026-03-10；上學期至 9 月底（郵戳為憑）",
+    "deadline_en": "Semester 2: by 2026-03-10; semester 1: by end of September (postmark)",
+    "amount": "國內學校每學年最高 20 萬元；國外學校最高 40 萬元",
+    "amount_en": "Up to NT$200,000 per year at Taiwanese schools; up to NT$400,000 abroad",
+    "summary": "大學部、碩士班、博士班學生。大學生每學期成績 80 分以上且在系前 10%、操行甲等（或 80 分以上）；碩博士學業及論文表現優異。經濟缺乏者優先錄取。",
+    "summary_en": "For undergraduate, master's and doctoral students. Undergraduates need a semester average of 80+, a top-10% department rank and good conduct; graduate students need outstanding coursework and thesis work. Students with financial need get priority.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "min_score": 80,
+      "score_strict": false,
+      "manual_review": [
+        "大學生：每學期成績 80 分以上且在系前 10%、操行甲等",
+        "碩博士：學業及論文表現優異；經濟缺乏者優先"
+      ],
+      "manual_review_en": [
+        "Undergraduates: 80+ and top 10% of the department, good conduct",
+        "Graduate: outstanding coursework and thesis; financial need preferred"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "下學期截至 3/10，上學期截至 9 月底",
+        "period_en": "下學期截至 3/10，上學期截至 9 月底"
+      }
+    ],
+    "windows": [
+      {
+        "start": null,
+        "end": "2026-03-10"
+      },
+      {
+        "start": null,
+        "end": "2026-09-30"
+      }
+    ],
+    "est_year_min": 0,
+    "est_year_max": 200000,
+    "est_note": "每學年最高 20 萬元，實際金額我沒讀到",
+    "est_note_en": "Up to NT$200,000 a year; the actual amount was not read"
+  },
+  {
+    "id": "ccf-resilient-generation",
+    "name": "韌世代獎助學金（台灣兒童暨家庭扶助基金會）",
+    "name_en": "Resilient Generation Scholarship (CCF Taiwan)",
+    "type": "獎學金",
+    "provider": "台灣兒童暨家庭扶助基金會（家扶）",
+    "provider_en": "Taiwan Fund for Children and Families (CCF)",
+    "url": "https://www.ccf.org.tw/news/file/AMJGzeP",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-13（郵戳為憑，寄戶籍地家扶中心）",
+    "deadline_en": "2026-03-13 (postmark; mail to the CCF center of your registered address)",
+    "amount": "大學每學期 2 萬元；碩士每學期 3 萬元",
+    "amount_en": "University NT$20,000 per semester; master's NT$30,000",
+    "summary": "未滿 25 歲、就讀國內大學或碩士班；114 學年第一學期平均 75 分以上；非家扶經濟扶助對象；家庭經濟困難並有特殊狀況（如主要生計者死亡、重病、失業）；另有低收入與家庭所得相關條件。",
+    "summary_en": "Under 25, studying at a Taiwanese university or master's program; first-semester average of 75+; not already a CCF aid recipient; household in financial difficulty with a special circumstance (e.g. breadwinner died, seriously ill, unemployed); plus income-related conditions.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "min_score": 75,
+      "score_strict": true,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "未滿 25 歲；前一學期平均 75 分以上",
+        "非家扶經濟扶助對象；家庭經濟困難且有特殊狀況（如主要生計者死亡、重病、失業）",
+        "另有低收入及家庭所得相關條件（我沒讀到細節）"
+      ],
+      "manual_review_en": [
+        "Under 25; average of 75+ last semester",
+        "Not a CCF aid recipient; financial hardship plus a special circumstance (e.g. breadwinner died, ill, unemployed)",
+        "Further low-income and household-income conditions (details not read)"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "截至 3/13",
+        "period_en": "截至 3/13"
+      }
+    ],
+    "windows": [
+      {
+        "start": null,
+        "end": "2026-03-13"
+      }
+    ],
+    "est_by_level": {
+      "大學": [
+        40000,
+        40000
+      ],
+      "碩士": [
+        60000,
+        60000
+      ]
+    },
+    "est_note": "以每年兩學期計",
+    "est_note_en": "Counted for two semesters a year"
+  },
+  {
+    "id": "chongyou-scholarship",
+    "name": "崇友實業獎學金（崇友文教基金會）",
+    "name_en": "Chong You Industrial Scholarship",
+    "type": "獎學金",
+    "provider": "崇友實業（基金會）",
+    "provider_en": "Chong You Industrial (foundation)",
+    "url": "https://www.gfc.org.tw/project-news/2735",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-20 12:00",
+    "deadline_en": "2026-03-20 12:00",
+    "amount": "每名 5 萬元，40 名",
+    "amount_en": "NT$50,000 each, 40 awards",
+    "summary": "國內大專院校日間部或進修部之電機、機械、建築、土木、電子、光電、資訊工程或科技領域學生；前一學期學業 75 分以上、操行 80 分以上；無小過以上懲處；須為低收、中低收入戶或清寒家庭。",
+    "summary_en": "For day or in-service students in electrical, mechanical, architecture, civil, electronics, photonics, computer engineering or technology fields; academic 75+ and conduct 80+ last semester; no minor demerit or worse; must be from a low-income, middle-low-income or hardship family.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": [
+        "理工"
+      ],
+      "min_score": 75,
+      "score_strict": true,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "前一學期學業 75 分以上、操行 80 分以上，無小過以上懲處",
+        "需為低收、中低收入戶或清寒家庭（清寒的認定我沒讀到）",
+        "限電機、機械、建築、土木、電子、光電、資訊工程或科技領域"
+      ],
+      "manual_review_en": [
+        "Academic 75+ and conduct 80+ last semester, no minor demerit or worse",
+        "Must be low-income, middle-low-income or a hardship family (definition not read)",
+        "Limited to electrical, mechanical, architecture, civil, electronics, photonics, computer engineering or technology fields"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "2/23–3/20",
+        "period_en": "2/23–3/20"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-02-23",
+        "end": "2026-03-20"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "02-23",
+          "end": "03-20"
+        }
+      ]
+    },
+    "est_year_min": 50000,
+    "est_year_max": 50000,
+    "est_note": "每名 5 萬元",
+    "est_note_en": "NT$50,000 each"
+  },
+  {
+    "id": "kuantu-temple-grant",
+    "name": "關渡宮助學金",
+    "name_en": "Guandu Temple Student Grant",
+    "type": "補助",
+    "provider": "財團法人台北市關渡宮",
+    "provider_en": "Taipei Guandu Temple Foundation",
+    "url": "https://www.kuantu.org.tw/GDT_C_04_02.html",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-31（線上 5:00 截止，紙本郵戳為憑）",
+    "deadline_en": "2026-03-31 (online until 5:00; paper by postmark)",
+    "amount": "每名 5,000 元，約 1,400 名",
+    "amount_en": "NT$5,000 each, about 1,400 awards",
+    "summary": "25 歲以下就讀大專院校日間部等在學生（不含夜間部、進修部、在職專班、研究所）；須為低收入、中低收入、特殊境遇、弱勢兒少或持有身心障礙證明者；依成績排序錄取。",
+    "summary_en": "Under 25, in day-division programs at colleges (not night, in-service, executive or graduate programs); must be low-income, middle-low-income, special-circumstances, disadvantaged or hold a disability certificate; ranked by grades.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [
+        "低收入戶",
+        "中低收入戶",
+        "特殊境遇家庭",
+        "身心障礙"
+      ],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "25 歲以下；日間部；不含夜間部、進修部、在職專班、研究所"
+      ],
+      "manual_review_en": [
+        "Under 25; day division only; not night, in-service, executive or graduate programs"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "3/4–3/31",
+        "period_en": "3/4–3/31"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-03-04",
+        "end": "2026-03-31"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-04",
+          "end": "03-31"
+        }
+      ]
+    },
+    "est_year_min": 5000,
+    "est_year_max": 5000,
+    "est_note": "每名 5,000 元",
+    "est_note_en": "NT$5,000 each"
+  },
+  {
+    "id": "dapeng-charity",
+    "name": "大鵬科技慈善基金會獎助學金",
+    "name_en": "Dapeng Technology Charity Foundation Scholarship",
+    "type": "補助",
+    "provider": "大鵬科技慈善基金會",
+    "provider_en": "Dapeng Technology Charity Foundation",
+    "url": "https://cpok.tw/68235",
+    "source_label": "民間整理文（cpok.tw，2026 年）",
+    "source_label_en": "Third-party roundup (cpok.tw, 2026)",
+    "source_type": "aggregator",
+    "extra_sources": [],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-20",
+    "deadline_en": "2026-03-20",
+    "amount": "每名 1.5 萬元，10 名",
+    "amount_en": "NT$15,000 each, 10 awards",
+    "summary": "25 歲以下就讀公私立大專院校；前一學期成績（含操行）70 分以上；中低收入學生；未領其他獎助學金。",
+    "summary_en": "Under 25 at a public or private college; last-semester grades (including conduct) of 70+; middle-low-income students; no other scholarship.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "min_score": 70,
+      "score_strict": true,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "25 歲以下；前一學期成績（含操行）70 分以上",
+        "中低收入學生；未領其他獎助學金（認定方式我沒讀到）"
+      ],
+      "manual_review_en": [
+        "Under 25; last-semester grades including conduct 70+",
+        "Middle-low-income students; no other scholarship (verification method not read)"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。 整理文沒有附連結，申請方式請看原文。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement. The roundup gave no link; see it for how to apply.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "2/10–3/20",
+        "period_en": "2/10–3/20"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-02-10",
+        "end": "2026-03-20"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "02-10",
+          "end": "03-20"
+        }
+      ]
+    },
+    "est_year_min": 15000,
+    "est_year_max": 15000,
+    "est_note": "每名 1.5 萬元",
+    "est_note_en": "NT$15,000 each"
+  },
+  {
+    "id": "changyi-charity",
+    "name": "昌益慈善基金會助學金",
+    "name_en": "Changyi Charity Foundation Grant",
+    "type": "補助",
+    "provider": "昌益慈善基金會",
+    "provider_en": "Changyi Charity Foundation",
+    "url": "https://cpok.tw/68235",
+    "source_label": "民間整理文（cpok.tw，2026 年）",
+    "source_label_en": "Third-party roundup (cpok.tw, 2026)",
+    "source_type": "aggregator",
+    "extra_sources": [],
+    "updated": "2026（民間整理文）",
+    "deadline": "3/1–3/31、9/1–9/30",
+    "deadline_en": "3/1–3/31 and 9/1–9/30",
+    "amount": "每學期最高 5,000 元（視經費）",
+    "amount_en": "Up to NT$5,000 per semester (depending on funds)",
+    "summary": "領有低收入戶證明，就讀公私立大學日間部；前一學期學科及操行成績 80 分以上。大一下學期起可申請。",
+    "summary_en": "Holds a low-income household certificate and studies in the day division of a public or private university; last-semester academic and conduct scores of 80+. Open from the second semester of year 1.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [
+        "低收入戶"
+      ],
+      "majors": null,
+      "min_score": 80,
+      "score_strict": true,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "前一學期學科及操行成績 80 分以上；日間部；大一下學期起可申請"
+      ],
+      "manual_review_en": [
+        "Last-semester academic and conduct scores of 80+; day division; open from semester 2 of year 1"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。 整理文沒有附連結。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement. The roundup gave no link.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "3/1–3/31 與 9/1–9/30",
+        "period_en": "3/1–3/31 與 9/1–9/30"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-03-01",
+        "end": "2026-03-31"
+      },
+      {
+        "start": "2026-09-01",
+        "end": "2026-09-30"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-01",
+          "end": "03-31"
+        },
+        {
+          "start": "09-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 5000,
+    "est_year_max": 10000,
+    "est_note": "每學期最高 5,000 元，實際金額視經費而定",
+    "est_note_en": "Up to NT$5,000 per semester depending on funds",
+    "pattern": "每年 3 月與 9 月各一次",
+    "pattern_en": "Twice a year, in March and September"
+  },
+  {
+    "id": "weidi-ethics",
+    "name": "威帝建設倫理專案獎學金",
+    "name_en": "Weidi Construction Ethics Scholarship",
+    "type": "獎學金",
+    "provider": "威帝建設（整理文未列明主辦單位）",
+    "provider_en": "Weidi Construction (organizer not named in the roundup)",
+    "url": "https://osa.nccu.edu.tw/files/60799424569169226d2d0a.pdf",
+    "source_label": "政大學務處存放的申請文件（取自民間整理文，我沒有打開確認）",
+    "source_label_en": "Application document hosted by NCCU's student affairs office (from a roundup; not opened)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-31 17:00",
+    "deadline_en": "2026-03-31 17:00",
+    "amount": "每名 2 萬元，55 名",
+    "amount_en": "NT$20,000 each, 55 awards",
+    "summary": "正就讀國內大學（含大專日間部、進修學士班）；需提交推薦書及倫理相關心得或反思文件；不得同時領取政府或其他同性質獎助學金。成績門檻我沒讀到。",
+    "summary_en": "Studying at a Taiwanese university (day division or evening bachelor's programs); needs a recommendation and an essay or reflection on ethics; cannot hold a government or similar scholarship at the same time. Grade threshold not read.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "需推薦書與倫理相關心得或反思文件；不得同時領取政府或其他同性質獎助學金",
+        "成績門檻我沒讀到"
+      ],
+      "manual_review_en": [
+        "Needs a recommendation and an ethics essay or reflection; no government or similar scholarship at the same time",
+        "Grade threshold not read"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "3/1–3/31",
+        "period_en": "3/1–3/31"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-03-01",
+        "end": "2026-03-31"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-01",
+          "end": "03-31"
+        }
+      ]
+    },
+    "est_year_min": 20000,
+    "est_year_max": 20000,
+    "est_note": "每名 2 萬元",
+    "est_note_en": "NT$20,000 each"
+  },
+  {
+    "id": "cref-rotary",
+    "name": "中華扶輪教育基金會獎學金",
+    "name_en": "Rotary Educational Foundation of the R.O.C. Scholarship",
+    "type": "獎學金",
+    "provider": "中華扶輪教育基金會（經扶輪社推薦）",
+    "provider_en": "Rotary Educational Foundation of the R.O.C. (via Rotary club nomination)",
+    "url": "https://cref.yuansan.com/",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-10-20（8/1 起受理）",
+    "deadline_en": "2026-10-20 (opens 8/1)",
+    "amount": "碩士班每名 13.5 萬元；博士班每名 18 萬元",
+    "amount_en": "Master's NT$135,000 each; doctoral NT$180,000 each",
+    "summary": "35 歲以下國內研究所學生，成績優良且需研究；在職專班、EMBA 及領有公家機關單位者不予獎助；無清寒限制；需經扶輪社推薦。",
+    "summary_en": "Master's and doctoral students aged 35 or under in Taiwan with good grades and research; in-service programs, EMBA and public-sector employees are excluded; no hardship requirement; needs a Rotary club nomination.",
+    "conditions": {
+      "levels": [
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "35 歲以下；需經扶輪社推薦",
+        "在職專班、EMBA 及領有公家機關單位者不予獎助"
+      ],
+      "manual_review_en": [
+        "Aged 35 or under; needs a Rotary club nomination",
+        "In-service programs, EMBA and public-sector employees excluded"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "8/1–10/20",
+        "period_en": "8/1–10/20"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-08-01",
+        "end": "2026-10-20"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "08-01",
+          "end": "10-20"
+        }
+      ]
+    },
+    "est_by_level": {
+      "碩士": [
+        135000,
+        135000
+      ],
+      "博士": [
+        180000,
+        180000
+      ]
+    },
+    "est_note": "金額是否為每年我沒讀到",
+    "est_note_en": "Whether the amount is yearly was not read"
+  },
+  {
+    "id": "songshan-cihyou",
+    "name": "松山慈祐宮獎學金",
+    "name_en": "Songshan Cih-you Temple Scholarship",
+    "type": "獎學金",
+    "provider": "松山慈祐宮",
+    "provider_en": "Songshan Cih-you Temple",
+    "url": "https://www.ssjyg.org.tw/Upload/Download/b5a64c6e-0548-4505-bdf9-81db8b9eb12b.pdf",
+    "source_label": "民間整理文列出的申請表（我沒有打開確認）",
+    "source_label_en": "Application form listed in a roundup (not opened)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "第一學期 3/1–3/15；第二學期 9/15–9/30",
+    "deadline_en": "Semester 1: 3/1–3/15; semester 2: 9/15–9/30",
+    "amount": "大學組每名 4,500 元及獎狀",
+    "amount_en": "University group NT$4,500 each plus a certificate",
+    "summary": "設籍台北市松山、信義、南港、內湖、大安、中山區或新北市汐止區滿 6 個月以上；前一學期學科平均 80 分以上且各科及格，操行 80 分以上。研究生不適用，無收入限制。",
+    "summary_en": "Registered for at least 6 months in Taipei's Songshan, Xinyi, Nangang, Neihu, Da'an or Zhongshan districts or New Taipei's Xizhi; last-semester average of 80+ with no failed course, and conduct 80+. Graduate students excluded; no income limit.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "台北市",
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "min_score": 80,
+      "score_strict": true,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "限設籍台北市松山、信義、南港、內湖、大安、中山區或新北市汐止區滿 6 個月",
+        "前一學期學科平均 80 分以上、各科及格，操行 80 分以上"
+      ],
+      "manual_review_en": [
+        "Registered 6+ months in Taipei's Songshan, Xinyi, Nangang, Neihu, Da'an or Zhongshan districts or New Taipei's Xizhi",
+        "Last-semester average 80+ with no failed course; conduct 80+"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "3/1–3/15 與 9/15–9/30",
+        "period_en": "3/1–3/15 與 9/15–9/30"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-03-01",
+        "end": "2026-03-15"
+      },
+      {
+        "start": "2026-09-15",
+        "end": "2026-09-30"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-01",
+          "end": "03-15"
+        },
+        {
+          "start": "09-15",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 4500,
+    "est_year_max": 9000,
+    "est_note": "每次 4,500 元，一年最多兩次（是否可重複領取我沒讀到）",
+    "est_note_en": "NT$4,500 per round, up to two rounds a year (whether repeat awards are allowed was not read)",
+    "pattern": "每年 3 月與 9 月各一次",
+    "pattern_en": "Twice a year, in March and September"
+  },
+  {
+    "id": "baoan-temple",
+    "name": "大龍峒保安宮獎學金",
+    "name_en": "Dalongdong Baoan Temple Scholarship",
+    "type": "獎學金",
+    "provider": "大龍峒保安宮",
+    "provider_en": "Dalongdong Baoan Temple",
+    "url": "https://www.baoan.org.tw/scholarship.php?action=agree&id=6",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-12（3/3 起）",
+    "deadline_en": "2026-03-12 (opens 3/3)",
+    "amount": "大學每名 5,000 元",
+    "amount_en": "NT$5,000 each for university students",
+    "summary": "設籍台北市或新北市；公立大學學業 89 分以上、私立大學 90 分以上；操行 82 分以上（或甲等以上）；未享公費或其他獎學金。公、私立大學各錄取 50 名，無收入限制。",
+    "summary_en": "Registered in Taipei or New Taipei; academic 89+ at public universities or 90+ at private ones; conduct 82+ (or grade A); no government funding or other scholarship. 50 awards each for public and private universities; no income limit.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "台北市",
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "min_score": 89,
+      "score_strict": true,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "公立大學學業 89 分以上、私立大學 90 分以上；操行 82 分以上（或甲等以上）",
+        "未享公費或其他獎學金"
+      ],
+      "manual_review_en": [
+        "Academic 89+ at public or 90+ at private universities; conduct 82+ (or grade A)",
+        "No government funding or other scholarship"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "3/3–3/12",
+        "period_en": "3/3–3/12"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-03-03",
+        "end": "2026-03-12"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-03",
+          "end": "03-12"
+        }
+      ]
+    },
+    "est_year_min": 5000,
+    "est_year_max": 5000,
+    "est_note": "每名 5,000 元",
+    "est_note_en": "NT$5,000 each"
+  },
+  {
+    "id": "wenchang-temple",
+    "name": "台北市文昌宮獎學金／助學金",
+    "name_en": "Taipei Wenchang Temple Scholarship and Grant",
+    "type": "獎學金",
+    "provider": "台北市文昌宮",
+    "provider_en": "Taipei Wenchang Temple",
+    "url": "https://www.wenchang.org.tw/product_1616460.html",
+    "source_label": "民間整理文列出的申請表（我沒有打開確認）",
+    "source_label_en": "Application form listed in a roundup (not opened)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "每年 8/1–8/31（2026 年實際日期我沒讀到）",
+    "deadline_en": "Every year 8/1–8/31 (actual 2026 dates not read)",
+    "amount": "大學每名 7,000 元，160 名",
+    "amount_en": "NT$7,000 each for university students, 160 awards",
+    "summary": "25 歲以下大學生。獎學金需當年及前一年在文昌宮點光明燈或太歲燈，學期平均 85 分以上、操行 80 分以上；助學金限台北市中山區集英里居民的低收入清寒學生。不含夜間部、進修學士、空中大學與延畢生。",
+    "summary_en": "University students under 25. The scholarship requires lighting a lamp at the temple this year and last, a semester average of 85+ and conduct 80+; the grant is for low-income students living in Jiying Village, Zhongshan District, Taipei. Night, in-service, Open University and extended-study students excluded.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "min_score": 85,
+      "score_strict": false,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "獎學金：需當年及前一年在文昌宮點光明燈或太歲燈，學期平均 85 分以上、操行 80 分以上",
+        "助學金：限台北市中山區集英里居民的低收入清寒學生",
+        "25 歲以下；不含夜間部、進修學士、空中大學、延畢生"
+      ],
+      "manual_review_en": [
+        "Scholarship: lamp lit at the temple this year and last, average 85+, conduct 80+",
+        "Grant: low-income students living in Jiying Village, Zhongshan District, Taipei",
+        "Under 25; night, in-service, Open University and extended-study students excluded"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "每年",
+        "term_en": "Yearly",
+        "period": "8/1–8/31（2026 年實際日期我沒讀到）",
+        "period_en": "8/1–8/31（2026 年實際日期我沒讀到）"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "08-01",
+          "end": "08-31"
+        }
+      ]
+    },
+    "est_year_min": 7000,
+    "est_year_max": 7000,
+    "est_note": "每名 7,000 元",
+    "est_note_en": "NT$7,000 each",
+    "pattern": "每年 8 月",
+    "pattern_en": "Every August"
+  },
+  {
+    "id": "dajia-mazu",
+    "name": "媽祖有愛獎助學金（大甲媽社會福利基金會）",
+    "name_en": "Dajia Mazu Love Scholarship and Grant",
+    "type": "獎學金",
+    "provider": "大甲媽社會福利基金會",
+    "provider_en": "Dajia Mazu Social Welfare Foundation",
+    "url": "https://www.dajiamazu.org.tw/storage/activity/20260225134236786.pdf",
+    "source_label": "民間整理文列出的申請書（我沒有打開確認）",
+    "source_label_en": "Application form listed in a roundup (not opened)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-31（3/1 起，每日 8:00–17:00）",
+    "deadline_en": "2026-03-31 (opens 3/1, daily 8:00–17:00)",
+    "amount": "獎學金 6,000 元（40 名）；助學金 1 萬元（40 名）",
+    "amount_en": "Scholarship NT$6,000 (40 awards); grant NT$10,000 (40 awards)",
+    "summary": "設籍台中大甲、大安、外埔或后里等區滿 1 年以上。獎學金（未享公費者）學業公私立皆 85 分以上、操行 80 分以上、體育 70 分以上；助學金學業 60 分以上、操行及體育 70 分以上，低收入戶第一款及安置機構學生優先。",
+    "summary_en": "Registered for at least a year in Taichung's Dajia, Da'an, Waipu or Houli. Scholarship (for students without government funding): academic 85+, conduct 80+, PE 70+. Grant: academic 60+, conduct and PE 70+, with priority for first-category low-income households and students in care.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "台中市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "min_score": 60,
+      "score_strict": true,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "限設籍台中大甲、大安、外埔或后里等區滿 1 年",
+        "獎學金：學業 85 分以上、操行 80 分以上、體育 70 分以上；助學金：學業 60 分以上、操行及體育 70 分以上"
+      ],
+      "manual_review_en": [
+        "Registered 1+ year in Dajia, Da'an, Waipu or Houli, Taichung",
+        "Scholarship: academic 85+, conduct 80+, PE 70+; grant: academic 60+, conduct and PE 70+"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "3/1–3/31",
+        "period_en": "3/1–3/31"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-03-01",
+        "end": "2026-03-31"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-01",
+          "end": "03-31"
+        }
+      ]
+    },
+    "est_year_min": 6000,
+    "est_year_max": 10000,
+    "est_note": "獎學金 6,000 元；助學金 1 萬元（擇一）",
+    "est_note_en": "Scholarship NT$6,000; grant NT$10,000 (one or the other)"
+  },
+  {
+    "id": "post-office-scholarship",
+    "name": "郵局獎學金（中華郵政）",
+    "name_en": "Chunghwa Post Scholarship",
+    "type": "獎學金",
+    "provider": "中華郵政",
+    "provider_en": "Chunghwa Post",
+    "url": "https://ipost.post.gov.tw/pst/home.html",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-04-30（4/1 起，線上申請）",
+    "deadline_en": "2026-04-30 (opens 4/1; online)",
+    "amount": "大專組 2,000 元；研究所組 3,000 元",
+    "amount_en": "College NT$2,000; graduate NT$3,000",
+    "summary": "限郵局壽險保戶本人或其子女；近兩學期其中一學期平均 80 分以上或甲等以上；無經濟條件限制。",
+    "summary_en": "For holders of Chunghwa Post life insurance or their children; an average of 80+ (or grade A) in one of the last two semesters; no income test.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "min_score": 80,
+      "score_strict": false,
+      "nationalities": [
+        "本國籍"
+      ],
+      "manual_review": [
+        "限郵局壽險保戶本人或其子女",
+        "近兩學期其中一學期平均 80 分以上或甲等以上"
+      ],
+      "manual_review_en": [
+        "Must be a Chunghwa Post life-insurance holder or their child",
+        "Average of 80+ (or grade A) in one of the last two semesters"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "4/1–4/30",
+        "period_en": "4/1–4/30"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-04-01",
+        "end": "2026-04-30"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "04-01",
+          "end": "04-30"
+        }
+      ]
+    },
+    "est_by_level": {
+      "大學": [
+        2000,
+        2000
+      ],
+      "碩士": [
+        3000,
+        3000
+      ],
+      "博士": [
+        3000,
+        3000
+      ]
+    }
+  },
+  {
+    "id": "cwt-foundation",
+    "name": "中華民國電腦技能基金會獎學金",
+    "name_en": "Computer Skills Foundation Scholarship",
+    "type": "獎學金",
+    "provider": "中華民國電腦技能基金會",
+    "provider_en": "Computer Skills Foundation of the R.O.C.",
+    "url": "https://www.cwt.org.tw/ScholarshipNet/LogIn.aspx",
+    "source_label": "民間整理文列出的主辦單位網址（我沒有打開確認）",
+    "source_label_en": "Organizer's website as listed in a third-party roundup (I did not open it)",
+    "source_type": "aggregator",
+    "extra_sources": [
+      {
+        "label": "民間整理文（cpok.tw，2026 年）",
+        "label_en": "Third-party roundup (cpok.tw, 2026)",
+        "url": "https://cpok.tw/68235",
+        "type": "aggregator"
+      }
+    ],
+    "updated": "2026（民間整理文）",
+    "deadline": "2026-03-09（1/2 起）",
+    "deadline_en": "2026-03-09 (opens 1/2)",
+    "amount": "每名 1,000 元及獎狀，共 180 名",
+    "amount_en": "NT$1,000 each plus a certificate, 180 awards",
+    "summary": "國內公私立大專院校在學生；2025 年取得 CWT 全民中文能力檢定或 LCT 中文聽力理解檢定合格證書。",
+    "summary_en": "Students at Taiwanese colleges holding a CWT or LCT Chinese-proficiency certificate obtained in 2025.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "需 2025 年取得 CWT 全民中文能力檢定或 LCT 中文聽力理解檢定合格證書"
+      ],
+      "manual_review_en": [
+        "Needs a CWT or LCT Chinese-proficiency certificate obtained in 2025"
+      ]
+    },
+    "closed": false,
+    "note": "資料取自民間整理文，我沒有逐項對照主辦單位公告；金額、資格與日期請以官方公告為準。",
+    "note_en": "Taken from a third-party roundup; I did not check each item against the organizer's own notice. Confirm amounts, eligibility and dates with the official announcement.",
+    "history": [
+      {
+        "term": "2026",
+        "term_en": "2026",
+        "period": "1/2–3/9",
+        "period_en": "1/2–3/9"
+      }
+    ],
+    "windows": [
+      {
+        "start": "2026-01-02",
+        "end": "2026-03-09"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "01-02",
+          "end": "03-09"
+        }
+      ]
+    },
+    "est_year_min": 1000,
+    "est_year_max": 1000,
+    "est_note": "每名 1,000 元",
+    "est_note_en": "NT$1,000 each"
+  },
+  {
+    "id": "moe-lihpao-furong",
+    "name": "麗寶福容獎助學金（淡水分區）",
+    "name_en": "Lihpao Fullon Scholarship (Tamsui area)",
+    "type": "獎學金",
+    "provider": "財團法人麗寶文化藝術基金會",
+    "provider_en": "Lihpao Foundation",
+    "url": "https://www.lihpao.org.tw/active_detail.php?no=95",
+    "source_label": "麗寶基金會說明頁（圓夢助學網所列）",
+    "source_label_en": "Foundation page (as listed by MOE)",
+    "source_type": "official",
+    "extra_sources": [
+      {
+        "label": "教育部圓夢助學網（民間團體獎助學金）",
+        "label_en": "MOE Dream-Support Network (private grants)",
+        "url": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=6A6B57F5FE966020",
+        "type": "official"
+      }
+    ],
+    "updated": "2026-12（圓夢助學網）",
+    "deadline": "一般類別每年 9/1–9/30（由學校統辦）",
+    "deadline_en": "General categories every year 9/1–9/30 (handled by schools)",
+    "amount": "大專每名 10,000 元",
+    "amount_en": "NT$10,000 each for college",
+    "summary": "就讀新北市淡水分區（含三芝、石門）學校，持低收、中低收、弱勢兒少扶助或身障證明的學生，A 組平均 85 分以上。由學校統一送件，不受理個人申請。",
+    "summary_en": "For students at schools in New Taipei's Tamsui area (incl. Sanzhi and Shimen) with low-income, mid-low-income, disadvantaged-child or disability proof; Group A needs an average of 85+. Schools submit; no individual applications.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [
+        "低收入戶",
+        "中低收入戶",
+        "身心障礙"
+      ],
+      "majors": null,
+      "manual_review": [
+        "須就讀淡水區、三芝、石門的學校",
+        "A 組平均 85 分以上（身障者 B 組 60 分以上）",
+        "須由學校彙整送件",
+        "無重大違規紀錄"
+      ],
+      "manual_review_en": [
+        "Must study at a school in Tamsui, Sanzhi or Shimen",
+        "Group A average 85+ (disabled students' Group B 60+)",
+        "Submitted through the school",
+        "No serious disciplinary record"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "「新北市」是看就讀地區而不是戶籍；頁面另列 115/09/01–115/12/31，與一般類別 9 月截止不一致，請以基金會公告為準。",
+    "note_en": "Region is where you study, not where you are registered. The page also lists 9/1–12/31 which conflicts with the September deadline; check the foundation's notice.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 10000,
+    "est_year_max": 10000,
+    "est_note": "大專每名固定金額",
+    "est_note_en": "Fixed amount for college",
+    "doc_tags": [
+      "transcript",
+      "poverty",
+      "household"
+    ],
+    "req_tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "moe-fuqing-tunnel",
+    "name": "福清青年獎學金（中華民國隧道協會）",
+    "name_en": "Fu-Ching Youth Scholarship (Chinese Tunnel Association)",
+    "type": "獎學金",
+    "provider": "社團法人中華民國隧道協會",
+    "provider_en": "Chinese Tunnel Association",
+    "url": "https://forms.gle/3PxqFBvTaGrk9n4y9",
+    "source_label": "協會說明表單（圓夢助學網所列）",
+    "source_label_en": "Association info form (as listed by MOE)",
+    "source_type": "official",
+    "extra_sources": [
+      {
+        "label": "教育部圓夢助學網（民間團體獎助學金）",
+        "label_en": "MOE Dream-Support Network (private grants)",
+        "url": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=1E77F44E3255EFB0",
+        "type": "official"
+      }
+    ],
+    "updated": "2026-12（圓夢助學網）",
+    "deadline": "2025-11-25 至 2026-01-05（上一輪）",
+    "deadline_en": "11/25/2025–1/5/2026 (latest round)",
+    "amount": "每名 30,000 元，10 名",
+    "amount_en": "NT$30,000 each, 10 awards",
+    "summary": "大三以上或研究生，就讀土木、水利、地質、營建、資源等相關系所，修過隧道相關課程。以線上表單申請，附推薦表和自述。",
+    "summary_en": "Third-year-and-above or graduate students in civil, hydraulic, geological, construction or resource engineering who took tunnel-related courses. Online form with recommendation and statement.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": [
+        "理工"
+      ],
+      "manual_review": [
+        "大三以上或研究生",
+        "須修過隧道工程、地下空間、工程地質或營建等相關課程",
+        "需附課程學分證明、推薦表、自述（2 頁或 3 分鐘影片）"
+      ],
+      "manual_review_en": [
+        "Year 3+ or graduate student",
+        "Must have taken tunnel-related courses",
+        "Needs course credit proof, recommendation form and a statement (2 pages or 3-min video)"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "這是上一輪日期，下一輪尚未公告；系所限土木相關，系統只能以「理工」粗略篩。",
+    "note_en": "These dates are for the last round; the next is not announced. The department limit is civil-related; the system only filters roughly by 'engineering'.",
+    "history": [],
+    "windows": [
+      {
+        "start": "2025-11-25",
+        "end": "2026-01-05"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "11-25",
+          "end": "01-05"
+        }
+      ]
+    },
+    "est_year_min": 30000,
+    "est_year_max": 30000,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount",
+    "doc_tags": [
+      "transcript",
+      "recommend",
+      "autobio"
+    ],
+    "req_tags": [
+      "online"
+    ]
+  },
+  {
+    "id": "moe-doksa-dream",
+    "name": "大專青年築夢助學金（台北市榮盛關懷協會）",
+    "name_en": "Youth Dream-Building Grant (Rongsheng Care Association, Taipei)",
+    "type": "獎學金",
+    "provider": "社團法人台北市榮盛關懷協會",
+    "provider_en": "Taipei Rongsheng Care Association",
+    "url": "https://www.doksacare.org.tw/",
+    "source_label": "協會網站（圓夢助學網所列）",
+    "source_label_en": "Association site (as listed by MOE)",
+    "source_type": "official",
+    "extra_sources": [
+      {
+        "label": "教育部圓夢助學網（民間團體獎助學金）",
+        "label_en": "MOE Dream-Support Network (private grants)",
+        "url": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=F513185E9C28D29C",
+        "type": "official"
+      }
+    ],
+    "updated": "2026-12（圓夢助學網）",
+    "deadline": "2025-12-02 至 2026-01-11，額滿為止；每年兩次",
+    "deadline_en": "12/2/2025–1/11/2026 or until full; twice a year",
+    "amount": "每月最高 4,000 元",
+    "amount_en": "Up to NT$4,000 per month",
+    "summary": "就讀臺北市大專校院或研究所的學生。受獎者需每週約 4 小時參與協會學習與服務專案（週五晚上學習、週日服務）。線上報名，附 500 字自傳。",
+    "summary_en": "For students at universities or graduate schools in Taipei. Recipients join the association's learning and service program about 4 hours a week. Online form with a 500-word autobiography.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "台北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "須就讀臺北市的學校",
+        "需參與每週約 4 小時的學習與服務（週五 19:30–21:30、週日服務）",
+        "家境條件頁面未說明"
+      ],
+      "manual_review_en": [
+        "Must study at a school in Taipei",
+        "Weekly ~4 hours of learning and service (Fri 19:30–21:30, Sun service)",
+        "Income rules not stated"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "「台北市」是就讀地區；頁面另提到臺灣、港澳及國際學生專區，適用範圍可能不同，請向協會確認。",
+    "note_en": "'Taipei' is where you study. The page also mentions a Taiwan/HK-Macau/international zone that may differ; check with the association.",
+    "history": [],
+    "windows": [
+      {
+        "start": "2025-12-02",
+        "end": "2026-01-11"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "12-02",
+          "end": "01-11"
+        }
+      ]
+    },
+    "est_year_min": 0,
+    "est_year_max": 48000,
+    "est_note": "每月最高 4,000 元，月數依協會安排",
+    "est_note_en": "Up to NT$4,000/month; number of months set by association",
+    "doc_tags": [
+      "autobio"
+    ],
+    "req_tags": [
+      "service",
+      "online"
+    ]
+  },
+  {
+    "id": "moe-xinsheng-hope",
+    "name": "新生代希望工程（高雄市社福慈善總會）",
+    "name_en": "New Generation Hope Project (Kaohsiung Social Welfare Charity Federation)",
+    "type": "獎學金",
+    "provider": "社團法人高雄市社福慈善總會",
+    "provider_en": "Kaohsiung Social Welfare Charity Federation",
+    "url": "https://kswu.org.tw/",
+    "source_label": "慈善總會網站（圓夢助學網所列）",
+    "source_label_en": "Federation site (as listed by MOE)",
+    "source_type": "official",
+    "extra_sources": [
+      {
+        "label": "教育部圓夢助學網（民間團體獎助學金）",
+        "label_en": "MOE Dream-Support Network (private grants)",
+        "url": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=2C28D363038C300F",
+        "type": "official"
+      }
+    ],
+    "updated": "2026-12（圓夢助學網）",
+    "deadline": "長期計畫，在學期間可隨時申請",
+    "deadline_en": "Ongoing; apply any time while enrolled",
+    "amount": "每學期 10,000 元",
+    "amount_en": "NT$10,000 per semester",
+    "summary": "設籍臺南市或高雄市的低收入戶、中低收入戶或遭逢變故的清寒學生，大學平均 75 分以上（成績未達但經師長推薦與訪視評估也可能獲選）。受獎者每年需做 40 小時志工、上 18 小時課程。",
+    "summary_en": "Low- or mid-low-income students (or families hit by crisis) registered in Tainan or Kaohsiung; university average 75+ (below that, a teacher recommendation and home visit may still qualify). Recipients do 40 volunteer hours and 18 course hours a year.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "台南市",
+        "高雄市"
+      ],
+      "identities_any": [
+        "低收入戶",
+        "中低收入戶"
+      ],
+      "majors": null,
+      "manual_review": [
+        "低收入戶、中低收入戶或遭逢變故的邊緣戶",
+        "每年 40 小時志工與 18 小時課程，並出席頒發活動",
+        "不得同時領性質相近的其他助學計畫",
+        "需家訪評估"
+      ],
+      "manual_review_en": [
+        "Low-income, mid-low-income or crisis-hit family",
+        "40 volunteer hours and 18 course hours a year; attend award events",
+        "Cannot hold a similar aid programme at the same time",
+        "Home visit assessment"
+      ],
+      "min_score": 75,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "頁面把申請期間寫到 2027-12-31，是長期計畫的結束日期，實際請向慈善總會確認。",
+    "note_en": "The page's end date of 2027-12-31 is for the long-running plan; confirm actual dates with the federation.",
+    "history": [],
+    "rolling": true,
+    "est_year_min": 20000,
+    "est_year_max": 20000,
+    "est_note": "每學期 10,000 元，以兩學期計",
+    "est_note_en": "NT$10,000 per semester, two semesters",
+    "doc_tags": [
+      "household",
+      "transcript",
+      "poverty"
+    ],
+    "req_tags": [
+      "service",
+      "interview",
+      "no_double"
+    ]
+  },
+  {
+    "id": "moe-cdf-craft",
+    "name": "技藝職能獎學金（中華開發文教基金會）",
+    "name_en": "Craft and Skill Scholarship (China Development Foundation)",
+    "type": "獎學金",
+    "provider": "財團法人中華開發文教基金會",
+    "provider_en": "China Development Foundation",
+    "url": "https://www.cdffoundation.org/zh-tw/scholarships/vocational-education-scholarship",
+    "source_label": "基金會說明頁（圓夢助學網所列）",
+    "source_label_en": "Foundation page (as listed by MOE)",
+    "source_type": "official",
+    "extra_sources": [
+      {
+        "label": "教育部圓夢助學網（民間團體獎助學金）",
+        "label_en": "MOE Dream-Support Network (private grants)",
+        "url": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=90F64A99047355A7",
+        "type": "official"
+      }
+    ],
+    "updated": "2026-12（圓夢助學網）",
+    "deadline": "可隨時申請（至 2026-12-31）",
+    "deadline_en": "Apply any time (until 12/31/2026)",
+    "amount": "金額依當年度預算，全年總額上限 500 萬元",
+    "amount_en": "Amount set by yearly budget; annual cap NT$5 million",
+    "summary": "就讀大學或研究所、具藝術或體育專長的清寒學生（技職類不含外語、商管、電機電子資訊）。大二到大四前一學年術科平均 80 分以上或校排名前 40%，操行 80 分以上。需推薦信與作品。",
+    "summary_en": "Low-income students at universities or graduate schools with art or sports skills (vocational fields exclude languages, business and electrical/IT). Years 2–4 need practical-subject average 80+ or top 40%, conduct 80+. Recommendation letter and portfolio required.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [
+        "低收入戶",
+        "中低收入戶"
+      ],
+      "majors": null,
+      "manual_review": [
+        "限藝術或體育專長，技職類不含外語、商管、電機電子資訊",
+        "大二到四前一學年術科平均 80 分以上或校排名前 40%，操行 80 分以上",
+        "需教授或教練推薦信、清寒證明和作品",
+        "受獎滿一年後才可再申請"
+      ],
+      "manual_review_en": [
+        "Art or sports skills only; vocational fields exclude languages, business, EE/IT",
+        "Years 2–4: practical-subject average 80+ or top 40%, conduct 80+",
+        "Needs a recommendation, poverty proof and portfolio",
+        "May reapply after one year of the award"
+      ],
+      "nationalities": [
+        "本國籍"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "金額頁面沒寫（顯示 0～0 元）；申請年度標示為 114 年度，請向基金會確認。",
+    "note_en": "The amount is not stated (shown as 0–0); the page's year is marked 2025, so confirm with the foundation.",
+    "history": [],
+    "rolling": true,
+    "doc_tags": [
+      "recommend",
+      "poverty",
+      "works"
+    ],
+    "req_tags": []
+  },
+  {
+    "id": "moe-baozhong-hakka",
+    "name": "大學院校客家信仰文化研究生獎學金（褒忠亭義民中學財團）",
+    "name_en": "Hakka Belief and Culture Graduate Scholarship (Baozhong Pavilion Foundation)",
+    "type": "獎學金",
+    "provider": "財團法人褒忠亭義民中學財團",
+    "provider_en": "Baozhong Pavilion Yimin Foundation",
+    "url": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=367921C6BC7A934E",
+    "source_label": "圓夢助學網詳情頁",
+    "source_label_en": "MOE Dream-Support Network detail page",
+    "source_type": "official",
+    "extra_sources": [
+      {
+        "label": "教育部圓夢助學網（民間團體獎助學金）",
+        "label_en": "MOE Dream-Support Network (private grants)",
+        "url": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=367921C6BC7A934E",
+        "type": "official"
+      }
+    ],
+    "updated": "2026-12（圓夢助學網）",
+    "deadline": "2026-04-14 至 2026-12-31",
+    "deadline_en": "4/14–12/31/2026",
+    "amount": "每名最高 20 萬元，分兩期",
+    "amount_en": "Up to NT$200,000, in two instalments",
+    "summary": "台灣各大學研究生，論文研究義民爺信仰及客家傳統文化。需指導教授推薦書和論文計畫書，通過後先發一半，期中報告通過再發另一半。",
+    "summary_en": "Graduate students in Taiwan whose thesis studies Yimin-deity belief and Hakka culture. Needs advisor recommendation and thesis plan; half paid after approval, half after mid-term report.",
+    "conditions": {
+      "levels": [
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "論文主題須為義民爺信仰與客家傳統文化",
+        "需指導教授推薦書與經核可的論文計畫書、學生證影本",
+        "期中報告通過後才發第二期"
+      ],
+      "manual_review_en": [
+        "Thesis must be on Yimin-deity belief and Hakka culture",
+        "Advisor recommendation, approved thesis plan and student ID copy",
+        "Second half paid after the mid-term report"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "電子檔寄 ym.mm@msa.hinet.net，或紙本寄新竹縣新埔鎮義民路三段 360 號。",
+    "note_en": "Email ym.mm@msa.hinet.net or mail to 360 Yimin Rd. Sec. 3, Xinpu, Hsinchu County.",
+    "history": [],
+    "windows": [
+      {
+        "start": "2026-04-14",
+        "end": "2026-12-31"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "04-14",
+          "end": "12-31"
+        }
+      ]
+    },
+    "est_year_min": 0,
+    "est_year_max": 200000,
+    "est_note": "最高 20 萬元",
+    "est_note_en": "Up to NT$200,000",
+    "doc_tags": [
+      "recommend",
+      "plan"
+    ],
+    "req_tags": []
+  },
+  {
+    "id": "yushan-talent",
+    "name": "玉山培育傑出人才獎學金",
+    "name_en": "E.SUN Outstanding Talent Scholarship",
+    "type": "獎學金",
+    "provider": "玉山志工社會福利慈善事業基金會",
+    "provider_en": "E.SUN Volunteer & Social Welfare Foundation",
+    "url": "https://edoc.nycu.edu.tw/OpenData/IncomingAttachment/101691",
+    "source_label": "陽明交大轉載的辦法",
+    "source_label_en": "Rules as reposted by NYCU",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "",
+    "deadline": "每年 8/1–9/15",
+    "deadline_en": "Every year 8/1–9/15",
+    "amount": "管理、科技類每學年 20 萬元；人文類 10 萬元（分兩學期）",
+    "amount_en": "NT$200,000 per year (management, tech); NT$100,000 (humanities), paid in two semesters",
+    "summary": "品學兼優、不限家境。管理類（財金、經濟、商管、法律）和科技類（電機、資工、資管、數學、統計、物理）限指定 12 所大學的碩士生；人文類（音樂、美術）大三以上及碩士生，不限學校。得獎後每學期要維持班排前 20% 或 GPA 3.5。",
+    "summary_en": "Merit-based, no income test. Management (finance, economics, business, law) and tech (EE, CS, IM, math, stats, physics) are for master's students at 12 listed universities; humanities (music, art) for year-3+ and master's students at any school. Winners must keep a top-20% rank or GPA 3.5 each semester.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "管理、科技類限碩士生，且限台大、政大、清華、陽明交大、成大、中央、中興、中正、中山、北大、師大、台科大",
+        "人文類（音樂、美術）大三以上及碩士生，不限校系",
+        "得獎後每學期需班排前 20% 或 GPA 3.5 以上",
+        "需自傳、生涯規劃、成績單、戶籍謄本，並有面談"
+      ],
+      "manual_review_en": [
+        "Management and tech categories are master's only, at 12 listed universities",
+        "Humanities (music, art): year 3+ and master's, any school",
+        "Winners need top 20% or GPA 3.5 each semester",
+        "Autobiography, career plan, transcripts, household record, and an interview"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "我讀的是陽明交大轉載的辦法，年度我沒確認；申請期是 8/1–9/15（另一份整理寫 9/20，以前者為準）。",
+    "note_en": "I read the rules as reposted by NYCU and did not confirm the year. The window is 8/1–9/15 (another roundup said 9/20; I trust the former).",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "08-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 100000,
+    "est_year_max": 200000,
+    "est_note": "人文類 10 萬、其他 20 萬",
+    "est_note_en": "Humanities 100k, others 200k",
+    "doc_tags": [
+      "autobio",
+      "plan",
+      "transcript",
+      "household"
+    ],
+    "req_tags": [
+      "interview",
+      "no_double"
+    ]
+  },
+  {
+    "id": "auden-talent",
+    "name": "耀登炳南大專院校優秀人才獎學金",
+    "name_en": "Auden Bingnan Outstanding Talent Scholarship",
+    "type": "獎學金",
+    "provider": "財團法人耀登炳南教育基金會",
+    "provider_en": "Auden Bingnan Education Foundation",
+    "url": "https://www.auden.com.tw/2026scholarship/",
+    "source_label": "基金會 2026 年公告",
+    "source_label_en": "Foundation's 2026 notice",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2026",
+    "deadline": "每年約至 9/30（2026 年為 9/30）",
+    "deadline_en": "Until about 9/30 each year (9/30 in 2026)",
+    "amount": "金額在公告圖片中，我沒讀到",
+    "amount_en": "Amount is in an image on the notice; not read",
+    "summary": "限資（通）訊、生醫工程或環境永續相關系所的學士（二年級以上）、碩士、博士。學士班學期總平均 85 分以上且系排前 10%；碩博班總平均 85 分以上或 GPA 4.0。需學校推薦函，不能有不及格科目，操行 80 分以上。",
+    "summary_en": "For students in information/communications, biomedical engineering or environmental sustainability departments (bachelor year 2+, master's, PhD). Bachelor: semester average 85+ and top 10% in the department; graduate: 85+ or GPA 4.0. Needs a school recommendation; no failed subjects; conduct 80+.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": [
+        "理工"
+      ],
+      "manual_review": [
+        "限資（通）訊、生醫工程或環境永續相關系所",
+        "學士班：總平均 85 分以上且系排前 10%（一年級新生以前一學歷成績計）",
+        "需學校推薦函、成績單、身分證明、存摺封面、切結書",
+        "不含休學、延畢、學分班、空大"
+      ],
+      "manual_review_en": [
+        "Only information/communications, biomedical engineering or environmental sustainability departments",
+        "Bachelor: average 85+ and top 10% of the department (freshmen: previous degree)",
+        "Needs a school recommendation, transcript, ID, passbook and affidavit",
+        "Excludes suspended, extended-study, credit-class and Open University students"
+      ],
+      "score_strict": false,
+      "min_score": 85
+    },
+    "closed": false,
+    "note": "有別於另一份整理寫的「不限科系」，官方公告限定資通訊、生醫工程或環境永續相關系所。金額我沒讀到（那份整理寫大專 5 萬、研究所 10 萬，未經確認）；開始日期我用 8/1 估計。",
+    "note_en": "Unlike another roundup that said any major, the official notice limits it to information/communications, biomedical engineering or environmental sustainability. I did not read the amount (the roundup said 50k for college and 100k for graduate school, unconfirmed); the start date of 8/1 is my estimate.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "08-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "doc_tags": [
+      "transcript",
+      "recommend",
+      "bank",
+      "autobio"
+    ],
+    "req_tags": [
+      "online"
+    ]
+  },
+  {
+    "id": "panwenyuan-scholar",
+    "name": "潘文淵文教基金會獎學金",
+    "name_en": "Pan Wen Yuan Foundation Scholarship",
+    "type": "獎學金",
+    "provider": "財團法人潘文淵文教基金會",
+    "provider_en": "Pan Wen Yuan Foundation",
+    "url": "https://www.bebi.ntu.edu.tw/wp-content/uploads/2024/09/獎學金公告-113潘文淵獎學金.pdf",
+    "source_label": "台大系所轉載的 113 學年公告",
+    "source_label_en": "NTU department's repost of the 2024/25 notice",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "",
+    "deadline": "日期我沒讀到（約每年 9 月，各校自訂）",
+    "deadline_en": "Dates not read (around September; set by each school)",
+    "amount": "大學部 2.5 萬、碩士 5 萬、博士 10 萬",
+    "amount_en": "NT$25,000 undergraduate, NT$50,000 master's, NT$100,000 PhD",
+    "summary": "電子、資訊、通訊相關系所成績優秀的學生，班排前四分之一、操行優良，且不能兼領其他獎學金（8/1 到隔年 1/31）。碩一、博一新生不能申請。各校名額很少（大學部約 3 名）。",
+    "summary_en": "For top students in electronics, information and communications departments: top quarter of the class, good conduct, and no other scholarship (8/1 to the next 1/31). First-year master's and PhD students cannot apply. Very few places per school (about 3 for undergraduates).",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": [
+        "理工"
+      ],
+      "manual_review": [
+        "限電子、資訊、通訊相關系所",
+        "班排前四分之一以內、操行優良",
+        "不得兼領其他獎助學金（需簽切結）",
+        "碩一、博一新生不得申請；名額由各校分配"
+      ],
+      "manual_review_en": [
+        "Electronics, information and communications departments only",
+        "Top quarter of the class, good conduct",
+        "No other scholarship (affidavit required)",
+        "First-year master's/PhD excluded; places allocated per school"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "我讀的是 113 學年台大系所的轉載，名額是「全校」的人數；年度、日期和你學校是否有名額都要向系辦確認。",
+    "note_en": "I read an NTU department's repost for 2024/25; the places are per school. Check the year, dates and whether your school has places with your department office.",
+    "history": [],
+    "est_year_min": 25000,
+    "est_year_max": 100000,
+    "est_note": "依學制 2.5 萬到 10 萬",
+    "est_note_en": "NT$25k–100k by level",
+    "doc_tags": [
+      "transcript",
+      "rank",
+      "works"
+    ],
+    "req_tags": [
+      "no_double"
+    ]
+  },
+  {
+    "id": "hon-hai-tech",
+    "name": "鴻海科技獎",
+    "name_en": "Foxconn Technology Award",
+    "type": "獎學金",
+    "provider": "鴻海教育基金會",
+    "provider_en": "Hon Hai Education Foundation",
+    "url": "https://news.ltn.com.tw/news/life/breakingnews/5372247",
+    "source_label": "自由時報 2026-03-16 報導",
+    "source_label_en": "Liberty Times, 2026-03-16",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "",
+    "deadline": "2026 年 3/16–4/24",
+    "deadline_en": "3/16–4/24 in 2026",
+    "amount": "學術組 25 萬元、應用組 10 萬元",
+    "amount_en": "NT$250,000 (academic track), NT$100,000 (applied track)",
+    "summary": "邀請碩士生與博士生申請，研究領域為 AI、半導體、新世代通訊、資安、量子計算（學術組），或機器人、數位健康、智慧製造、智慧城市（應用組）。得主可與業師交流並有機會到鴻海集團實習。",
+    "summary_en": "Open to master's and PhD students in AI, semiconductors, next-generation communications, cybersecurity, quantum computing (academic track) or robotics, digital health, smart manufacturing, smart cities (applied track). Winners meet mentors and may intern at Foxconn.",
+    "conditions": {
+      "levels": [
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": [
+        "理工"
+      ],
+      "manual_review": [
+        "研究領域需符合學術組或應用組的指定領域",
+        "報導只寫「優秀碩博士生」，詳細門檻我沒讀到"
+      ],
+      "manual_review_en": [
+        "Research field must match the academic or applied track",
+        "The report only says 'outstanding master's and PhD students'; detailed requirements not read"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "只讀到新聞報導，沒讀到基金會簡章；我另一份整理寫需有已發表論文，報導沒有這項，未確認。",
+    "note_en": "I only read a news report, not the foundation's rules. Another roundup said a published paper is required; the report does not say so and I could not confirm it.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "03-16",
+          "end": "04-24"
+        }
+      ]
+    },
+    "est_year_min": 100000,
+    "est_year_max": 250000,
+    "est_note": "應用組 10 萬、學術組 25 萬",
+    "est_note_en": "Applied 100k, academic 250k"
+  },
+  {
+    "id": "nstc-undergrad-project",
+    "name": "國科會大專學生研究計畫",
+    "name_en": "NSTC Undergraduate Student Research Project",
+    "type": "獎學金",
+    "provider": "國家科學及技術委員會（由各大學統一送件）",
+    "provider_en": "National Science and Technology Council (submitted through universities)",
+    "url": "https://news.stust.edu.tw/id/91955",
+    "source_label": "南臺科大 2026 年公告",
+    "source_label_en": "A university's 2026 notice",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "",
+    "deadline": "學生約 2/8 前線上申請（各校自訂，2026 年）",
+    "deadline_en": "Students apply online by about 2/8 (set by each school; 2026)",
+    "amount": "研究助學金 6,000 元 × 8 個月，另補助耗材最高 2 萬元",
+    "amount_en": "NT$6,000 × 8 months, plus up to NT$20,000 for supplies",
+    "summary": "大二以上學生，由指導教授承諾指導，自己提出研究計畫。執行期 2026-07-01 到 2027-02-28，補助研究助學金每月 6,000 元共 8 個月，耗材另補助。需修過學術倫理課程；由學校研發處統一送件。",
+    "summary_en": "For students in year 2 or above with a supervising professor and their own research proposal. The 2026 term ran 2026-07-01 to 2027-02-28: NT$6,000 a month for 8 months plus supplies. Needs an academic ethics course; submitted through the university's research office.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": null,
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "大二以上（該校公告排除大四、碩博生，因執行期到次年 2 月）",
+        "需指導教授同意與學術倫理課程",
+        "由學校研發處統一送件，校內截止日早於國科會"
+      ],
+      "manual_review_en": [
+        "Year 2 and above (this school excluded year-4, master's and PhD students because the term runs to February)",
+        "Needs a supervising professor and an academic ethics course",
+        "Submitted by the university's research office; the internal deadline is earlier"
+      ],
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "我讀的是一所大學的 2026 年公告，規定可能因學校而異；研究創作獎（另頒 2 萬）那份整理有寫，公告裡沒提，未確認。",
+    "note_en": "I read one university's 2026 notice and rules may differ by school. The roundup mentions a NT$20,000 research award on completion; the notice does not, so unconfirmed.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "01-15",
+          "end": "02-08"
+        }
+      ]
+    },
+    "est_year_min": 48000,
+    "est_year_max": 68000,
+    "est_note": "4.8 萬助學金，耗材最高另 2 萬",
+    "est_note_en": "NT$48k stipend, up to 20k more for supplies",
+    "doc_tags": [
+      "plan",
+      "recommend",
+      "transcript"
+    ],
+    "req_tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "yunlin-poor-excellent",
+    "name": "雲林縣清寒優秀學生獎學金（大專）",
+    "name_en": "Yunlin County Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "雲林縣政府",
+    "provider_en": "Yunlin County Government",
+    "url": "https://osa.kmu.edu.tw/attachments/article/12436/雲林縣114學年度第1學期「中等以上學校清寒優秀獎學金」公文、申辦手冊、注意事項、辦法.pdf",
+    "source_label": "高雄醫大轉載的 114 學年第 1 學期公文",
+    "source_label_en": "Kaohsiung Medical Univ. repost of the 2025/26 term-1 notice",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2025-09",
+    "deadline": "114 學年第 1 學期為 9/15–10/15（另有第 2 學期，日期我沒讀到）",
+    "deadline_en": "Term 1 of 2025/26 was 9/15–10/15 (a term-2 round exists; dates not read)",
+    "amount": "大專（含研究所）每名 3,000 元，約 100 名",
+    "amount_en": "NT$3,000 each for college (incl. graduate), about 100 awards",
+    "summary": "設籍雲林縣滿 6 個月、家境清寒的大專生（含研究所），學業平均 80 分以上、體育 70 分以上。全程網路申請，學校要先在系統初審通過。",
+    "summary_en": "For college and graduate students from needy families registered in Yunlin County for 6+ months, average 80+ and PE 70+. Online only; the school must first approve in the system.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "雲林縣"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍雲林縣滿 6 個月",
+        "學業平均 80 分以上、體育 70 分以上（無體育成績不在此限）",
+        "須低收入戶證明，或家境有困難並經導師證明",
+        "夜間部、進修部、空大、在職專班不得申請；已領其他公設獎學金不得申請"
+      ],
+      "manual_review_en": [
+        "Registered in Yunlin County 6+ months",
+        "Average 80+ and PE 70+ (waived if no PE grade)",
+        "Low-income certificate, or hardship confirmed by your homeroom teacher",
+        "Night, continuing, Open University and in-service students excluded; no double receipt of public scholarships"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "我讀的是 114 學年第 1 學期的轉載公文；本學期以縣府公告為準。",
+    "note_en": "I read a repost of the 2025/26 term-1 notice; check the county's current notice.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "09-15",
+          "end": "10-15"
+        }
+      ]
+    },
+    "est_year_min": 3000,
+    "est_year_max": 6000,
+    "est_note": "每學期 3,000 元，以一到兩學期估算",
+    "est_note_en": "NT$3,000 per term, estimated for one or two terms",
+    "doc_tags": [
+      "transcript",
+      "poverty"
+    ],
+    "req_tags": [
+      "online",
+      "school",
+      "no_double"
+    ]
+  },
+  {
+    "id": "hsinchu-county-poor",
+    "name": "新竹縣清寒優秀學生獎學金（大專）",
+    "name_en": "Hsinchu County Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "新竹縣政府教育處",
+    "provider_en": "Hsinchu County Education Dept.",
+    "url": "https://www.mlses.mlc.edu.tw/wp-content/uploads/sites/55/2025/09/新竹縣政府114學年度第1學期清寒優秀學生獎學金.pdf",
+    "source_label": "苗栗某國小轉載的 114 學年第 1 學期公文",
+    "source_label_en": "A Miaoli primary school's repost of the 2025/26 term-1 notice",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2025-09",
+    "deadline": "114 學年第 1 學期學校須在 9/30 前辦理（另有第 2 學期，日期我沒讀到）",
+    "deadline_en": "Term 1 of 2025/26: schools handled it by 9/30 (a term-2 round exists; dates not read)",
+    "amount": "大專每名 3,000 元，每校約 1 名（上限 40 名）",
+    "amount_en": "NT$3,000 each for college, about one per school (max 40)",
+    "summary": "設籍新竹縣滿 6 個月、家境清寒的大專生（含夜間部），學期成績與操行都要 80 分以上。因為名額每校約 1 名，競爭激烈，依成績排序。",
+    "summary_en": "For needy college students registered in Hsinchu County for 6+ months; semester grades and conduct both 80+. Only about one place per school, ranked by grades.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新竹縣"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍新竹縣滿 6 個月",
+        "學期成績與操行成績都在 80 分以上",
+        "需清寒證明（校長、學務主任和導師審定，或附里長證明）",
+        "由學校先初審；每校名額約 1 名，依成績排序"
+      ],
+      "manual_review_en": [
+        "Registered in Hsinchu County 6+ months",
+        "Semester grade and conduct both 80+",
+        "Needs a poverty proof (approved by the principal, dean and homeroom teacher, or a village chief's certificate)",
+        "Reviewed by your school first; about one place per school, ranked by grades"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "這份文件沒提到研究所。我讀的是 114 學年第 1 學期的轉載公文。",
+    "note_en": "The document does not mention graduate school. I read a repost of the 2025/26 term-1 notice.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 3000,
+    "est_year_max": 6000,
+    "est_note": "每學期 3,000 元",
+    "est_note_en": "NT$3,000 per term",
+    "doc_tags": [
+      "transcript",
+      "poverty",
+      "household"
+    ],
+    "req_tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "miaoli-poor-excellent",
+    "name": "苗栗縣清寒優秀學生獎學金（大專）",
+    "name_en": "Miaoli County Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "苗栗縣政府教育處",
+    "provider_en": "Miaoli County Education Dept.",
+    "url": "https://fsis.thu.edu.tw/wwwvivian/scholar/document/1151/115158A.pdf",
+    "source_label": "東海大學轉載的辦法（115 學年檔案）",
+    "source_label_en": "Tunghai University's repost of the rules (2026/27 file)",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2026（辦法年度未標示）",
+    "deadline": "第 1 學期 9/1–9/30；第 2 學期 3/1 起（原文寫 3/30）",
+    "deadline_en": "Term 1: 9/1–9/30; term 2: from 3/1 (the text says 3/30)",
+    "amount": "大專每名 8,000 元，每學期 30 名",
+    "amount_en": "NT$8,000 each for college, 30 per term",
+    "summary": "設籍苗栗縣滿 6 個月、家境清寒的大專生，學業平均 80 分以上（原住民、新住民 75 分），每科及格，體育 70 分以上。金額比多數縣市高。",
+    "summary_en": "For needy college students registered in Miaoli County for 6+ months, average 80+ (75+ for Indigenous and new-resident students), no failed subject, PE 70+. The amount is higher than most counties.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "苗栗縣"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍苗栗縣滿 6 個月",
+        "學業平均 80 分以上（原住民、新住民 75 分），每科 60 分以上，操行 80 分以上",
+        "清寒證明：低收、中低收、特境，或經導師認定的變故、清寒",
+        "每學期只有 30 名"
+      ],
+      "manual_review_en": [
+        "Registered in Miaoli County 6+ months",
+        "Average 80+ (75+ for Indigenous/new residents), every subject 60+, conduct 80+",
+        "Poverty proof: low/mid-low income, special circumstances, or homeroom-teacher-confirmed hardship",
+        "Only 30 places per term"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "辦法沒標示年度，送件方式也沒寫，請向教育處或學校確認；我把含研究所的「大專院校」也列入，但文件寫的是大專院校。",
+    "note_en": "The rules show no year or submission method; check with the education department or school. The text says 'college' and I also listed graduate levels.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 8000,
+    "est_year_max": 16000,
+    "est_note": "每學期 8,000 元，以一到兩學期估算",
+    "est_note_en": "NT$8,000 per term, estimated for one or two terms",
+    "doc_tags": [
+      "poverty",
+      "transcript",
+      "household"
+    ],
+    "req_tags": []
+  },
+  {
+    "id": "hualien-poor-excellent",
+    "name": "花蓮縣清寒優秀學生獎學金（大專）",
+    "name_en": "Hualien County Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "花蓮縣政府",
+    "provider_en": "Hualien County Government",
+    "url": "https://fsis.thu.edu.tw/wwwvivian/scholar/document/1142/114274A.pdf",
+    "source_label": "東海大學轉載的要點（2025 年 5 月修正版）",
+    "source_label_en": "Tunghai University's repost of the rules (amended May 2025)",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2025-05 修正",
+    "deadline": "每學年一次，日期我沒讀到",
+    "deadline_en": "Once per year; dates not read",
+    "amount": "大學校院每名 6,000 元，約 40 名",
+    "amount_en": "NT$6,000 each for university, about 40",
+    "summary": "設籍花蓮縣滿 6 個月、持低收或中低收證明的大學生，學業平均 80 分以上、無懲處紀錄。研究所、夜間部、空大、推廣班不適用。向學校申請。",
+    "summary_en": "University students registered in Hualien County for 6+ months with a low or mid-low income certificate; average 80+ and no disciplinary record. Graduate, night, Open University and extension programs excluded. Apply through your school.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "花蓮縣"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍花蓮縣滿 6 個月",
+        "須有低收入戶或中低收入戶證明",
+        "學業平均 80 分以上、無懲處紀錄",
+        "研究所、夜間部、空大、推廣班不適用",
+        "由學校初審後送縣府"
+      ],
+      "manual_review_en": [
+        "Registered in Hualien County 6+ months",
+        "Low or mid-low income certificate required",
+        "Average 80+ and no disciplinary record",
+        "Graduate, night, Open University and extension programs excluded",
+        "Reviewed by your school, then the county"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "要點只寫「每學年提出申請」，沒有日期；請向花蓮縣政府或學校確認。",
+    "note_en": "The rules only say 'once per year' with no dates; check with the county or your school.",
+    "history": [],
+    "est_year_min": 6000,
+    "est_year_max": 6000,
+    "est_note": "每名 6,000 元",
+    "est_note_en": "NT$6,000 each",
+    "doc_tags": [
+      "household",
+      "poverty",
+      "transcript"
+    ],
+    "req_tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "penghu-poor-excellent",
+    "name": "澎湖縣清寒優秀學生獎學金（大專）",
+    "name_en": "Penghu County Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "澎湖縣政府",
+    "provider_en": "Penghu County Government",
+    "url": "https://osa.kmu.edu.tw/attachments/article/4972/108澎湖縣政府辦理各級學校 清寒優秀獎學金要點.pdf",
+    "source_label": "高雄醫大轉載的要點（108 年修正）",
+    "source_label_en": "Kaohsiung Medical Univ. repost of the rules (amended 2019)",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2019 修正",
+    "deadline": "第 1 學期 9/15–10/15；第 2 學期 3/15–4/15",
+    "deadline_en": "Term 1: 9/15–10/15; term 2: 3/15–4/15",
+    "amount": "大專每學期 4,000 元（約 40 名）；研究所 8,000 元（約 3 名）",
+    "amount_en": "NT$4,000 per term for college (about 40); NT$8,000 for graduate (about 3)",
+    "summary": "設籍澎湖縣並實際居住 6 個月以上、家境清寒的大專與研究所學生，學業成績與操行都要 80 分以上。低收、中低收優先。由學校向縣府申請。",
+    "summary_en": "For needy college and graduate students registered and living in Penghu County for 6+ months, with grades and conduct both 80+. Low and mid-low income get priority. Your school applies to the county.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "澎湖縣"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍並實際居住澎湖縣滿 6 個月",
+        "學業成績與操行都在 80 分以上；一年級上學期新生不適用",
+        "家境清寒，低收、中低收優先",
+        "夜間部、進修部、空大、享公費者不得申請"
+      ],
+      "manual_review_en": [
+        "Registered and living in Penghu County 6+ months",
+        "Grades and conduct both 80+; first-semester freshmen excluded",
+        "Needy family; low and mid-low income prioritized",
+        "Night, continuing, Open University and publicly funded students excluded"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "這是 2019 年修正的版本，現行金額和日期請向縣府確認。",
+    "note_en": "This is the version amended in 2019; confirm current amounts and dates with the county.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "09-15",
+          "end": "10-15"
+        },
+        {
+          "start": "03-15",
+          "end": "04-15"
+        }
+      ]
+    },
+    "est_year_min": 4000,
+    "est_year_max": 16000,
+    "est_note": "大專每學期 4,000、研究所 8,000，兩學期",
+    "est_note_en": "NT$4,000 per term for college, 8,000 for graduate, two terms",
+    "doc_tags": [
+      "transcript",
+      "household",
+      "poverty"
+    ],
+    "req_tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "kinmen-scholarship",
+    "name": "金門縣清寒優秀學生獎學金（大專）",
+    "name_en": "Kinmen County Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "金門縣政府教育局",
+    "provider_en": "Kinmen County Education Dept.",
+    "url": "https://osa.kmu.edu.tw/attachments/article/5462/109金門 縣政府 獎學金申請規定.pdf",
+    "source_label": "高雄醫大轉載的申請規定（103 學年起實施）",
+    "source_label_en": "Kaohsiung Medical Univ. repost of the rules (in force since 2014/15)",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2014 修訂",
+    "deadline": "第 1 學期 10/1–10/15；第 2 學期 3/1–3/15",
+    "deadline_en": "Term 1: 10/1–10/15; term 2: 3/1–3/15",
+    "amount": "大學每學期 4,000 元；考取碩士班一次 1 萬、博士班 2 萬",
+    "amount_en": "NT$4,000 per term for university; one-time NT$10,000 for entering a master's and NT$20,000 for a PhD",
+    "summary": "金門縣設籍的大專生，不看家境，只看成績：學業平均和操行都要 80 分以上、沒有不及格。本人設籍滿 3 年，或父母設籍滿 10 年且仍在籍。研究生有考取一次性獎學金。可直接寄縣府。",
+    "summary_en": "Kinmen-registered college students; no income test, just grades: average and conduct both 80+ and no failed subject. You need 3 years' registration yourself, or your parents need 10 years and still be registered. Graduate students get a one-time award for entering a program. Mail directly to the county.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "金門縣"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "本人在金門縣設籍滿 3 年，或父母（監護人）設籍滿 10 年且仍在籍",
+        "大專學業平均與操行都要 80 分以上，無不及格科目",
+        "大專一年級新生第 1 學期不得申請",
+        "不含夜間部、進修部、在職專班；享公費者不得申請"
+      ],
+      "manual_review_en": [
+        "Registered in Kinmen 3+ years yourself, or your parents 10+ years and still registered",
+        "College average and conduct both 80+, no failed subject",
+        "First-year freshmen cannot apply in term 1",
+        "Night, continuing and in-service programs excluded; publicly funded students excluded"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "這是 2014 年修訂的規定，我沒確認現在的金額與日期；請向金門縣政府教育局確認。",
+    "note_en": "These are the rules revised in 2014; I did not confirm current amounts or dates. Check with Kinmen County Education Dept.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "10-01",
+          "end": "10-15"
+        },
+        {
+          "start": "03-01",
+          "end": "03-15"
+        }
+      ]
+    },
+    "est_year_min": 4000,
+    "est_year_max": 8000,
+    "est_note": "每學期 4,000 元，兩學期",
+    "est_note_en": "NT$4,000 per term, two terms",
+    "doc_tags": [
+      "transcript",
+      "household",
+      "bank"
+    ],
+    "req_tags": []
+  },
+  {
+    "id": "keelung-poor-excellent",
+    "name": "基隆市清寒優秀學生獎學金（大專）",
+    "name_en": "Keelung City Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "基隆市政府教育處",
+    "provider_en": "Keelung City Education Dept.",
+    "url": "https://osa.ntua.edu.tw/userfiles/files/2-14基隆市政府獎學金辦法.pdf",
+    "source_label": "臺灣藝大轉載的辦法（111 年發布）",
+    "source_label_en": "NTUA repost of the rules (issued 2022)",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2022",
+    "deadline": "每學年一次，9/1–9/30",
+    "deadline_en": "Once a year, 9/1–9/30",
+    "amount": "大學、二專、五專 4–5 年級每名 5,000 元，約 35 名",
+    "amount_en": "NT$5,000 each for university, junior college and 5-year college years 4–5, about 35",
+    "summary": "設籍基隆市滿 6 個月、家境清寒的大專生，前一學年學業平均 80 分以上、各科 65 分以上，操行 80 分以上。名額不足時低收、中低收優先。學校統一送件。",
+    "summary_en": "For needy college students registered in Keelung City for 6+ months with last year's average 80+, every subject 65+ and conduct 80+. Low and mid-low income get priority. Your school submits.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "基隆市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍基隆市滿 6 個月",
+        "前一學年學業總平均 80 分以上，各科 65 分以上",
+        "德行：獎懲相抵後無警告以上處分，或操行 80 分以上",
+        "名額不足時依低收、中低收、清寒或家庭變故優先"
+      ],
+      "manual_review_en": [
+        "Registered in Keelung City 6+ months",
+        "Last year's average 80+, every subject 65+",
+        "Conduct: no warning or worse after offsets, or conduct 80+",
+        "Priority: low income, mid-low income, then hardship or family crisis"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "文件沒提研究所；這是 2022 年的辦法，請向教育處確認。",
+    "note_en": "The document does not mention graduate school; these are 2022 rules, confirm with the education department.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 5000,
+    "est_year_max": 5000,
+    "est_note": "每名 5,000 元",
+    "est_note_en": "NT$5,000 each",
+    "doc_tags": [
+      "transcript",
+      "household",
+      "poverty"
+    ],
+    "req_tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "taitung-love-peace",
+    "name": "臺東縣清寒優秀學生獎學金（大專）",
+    "name_en": "Taitung County Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "臺東縣政府",
+    "provider_en": "Taitung County Government",
+    "url": "https://fsis.thu.edu.tw/wwwvivian/scholar/document/1131/113173A.pdf",
+    "source_label": "東海大學轉載的辦法（106 年修訂）",
+    "source_label_en": "Tunghai University's repost of the rules (revised 2017)",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2017 修訂",
+    "deadline": "第 1 學期 10/1–10/31；第 2 學期 3/1–3/29",
+    "deadline_en": "Term 1: 10/1–10/31; term 2: 3/1–3/29",
+    "amount": "大專（五專 4–5 年級）每名 5,000 元（40 名）；研究所以上 10,000 元（10 名）",
+    "amount_en": "NT$5,000 each for college (40 awards); NT$10,000 for graduate (10 awards)",
+    "summary": "設籍臺東縣滿 6 個月、持低收或中低收證明的大專與研究所學生。大專平均 80 分、研究所 85 分，操行 80 分，體育 70 分，各科不得不及格。",
+    "summary_en": "For college and graduate students registered in Taitung County for 6+ months with a low or mid-low income certificate. College average 80, graduate 85, conduct 80, PE 70, no failed subject.",
+    "conditions": {
+      "levels": [
+        "大學",
+        "碩士",
+        "博士"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "台東縣"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍臺東縣滿 6 個月",
+        "須鄉鎮市公所出具的低收或中低收證明（村里長證明不適用）",
+        "大專平均 80 分、研究所 85 分，操行 80 分，體育 70 分，各科不得不及格",
+        "夜間部、進修部、推廣班、在職專班不適用",
+        "名額不足時依低收、成績、私校順序"
+      ],
+      "manual_review_en": [
+        "Registered in Taitung County 6+ months",
+        "Low or mid-low income certificate from the township office (village chief's proof not accepted)",
+        "College average 80, graduate 85, conduct 80, PE 70, no failed subject",
+        "Night, continuing, extension and in-service programs excluded",
+        "If over quota: low income, grades, then private schools"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "這是 2017 年修訂的版本，金額可能已改（另一份整理寫大專 6,000、研究所 12,000，我沒能確認）；請向縣府確認。",
+    "note_en": "This is the version revised in 2017 and amounts may have changed (another roundup said 6,000 and 12,000, unconfirmed). Check with the county.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "10-01",
+          "end": "10-31"
+        },
+        {
+          "start": "03-01",
+          "end": "03-29"
+        }
+      ]
+    },
+    "est_year_min": 5000,
+    "est_year_max": 20000,
+    "est_note": "大專每學期 5,000，研究所 10,000，一到兩學期",
+    "est_note_en": "NT$5,000 per term for college, 10,000 for graduate, one or two terms",
+    "doc_tags": [
+      "household",
+      "poverty",
+      "transcript"
+    ],
+    "req_tags": [
+      "school",
+      "no_double"
+    ]
+  },
+  {
+    "id": "chiayi-city-poor-excellent",
+    "name": "嘉義市清寒優秀學生獎學金（大專）",
+    "name_en": "Chiayi City Needy Outstanding Student Scholarship (college)",
+    "type": "獎學金",
+    "provider": "嘉義市政府教育處",
+    "provider_en": "Chiayi City Education Dept.",
+    "url": "https://osa.ntua.edu.tw/userfiles/files/2-4嘉義市政府獎學金要點.pdf",
+    "source_label": "臺灣藝大轉載的要點（112 年修正）",
+    "source_label_en": "NTUA repost of the rules (amended 2023)",
+    "source_type": "reprint",
+    "extra_sources": [],
+    "updated": "2023-01 修正",
+    "deadline": "第 1 學期 10/1–10/15；第 2 學期 3/1–3/15",
+    "deadline_en": "Term 1: 10/1–10/15; term 2: 3/1–3/15",
+    "amount": "大專每學期 5,000 元，23 名",
+    "amount_en": "NT$5,000 per term for college, 23 awards",
+    "summary": "設籍嘉義市滿 6 個月、家境清寒的大專生，前一學期學業平均 80 分以上，且無曠課、懲處紀錄。由學校初審後送市府，不受理個人申請。",
+    "summary_en": "For needy college students registered in Chiayi City for 6+ months with last term's average 80+ and no truancy or demerits. Your school reviews first; no individual applications.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "嘉義市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "manual_review": [
+        "設籍嘉義市滿 6 個月",
+        "前一學期學業平均 80 分以上，無曠課、懲處",
+        "大一新生第 2 學期才可申請",
+        "研究所、進修部、夜間部、空大不適用；已領其他公部門獎學金不得申請",
+        "低收、中低收學生需附證明"
+      ],
+      "manual_review_en": [
+        "Registered in Chiayi City 6+ months",
+        "Last term's average 80+, no truancy or demerits",
+        "Freshmen can apply from term 2",
+        "Graduate, continuing, night and Open University programs excluded; no other public scholarship",
+        "Low or mid-low income students attach a certificate"
+      ],
+      "min_score": 80,
+      "score_strict": false
+    },
+    "closed": false,
+    "note": "這是 2023 年修正的要點；請向教育處或學校確認今年日期。",
+    "note_en": "These are rules amended in 2023; confirm this year's dates with the education department or your school.",
+    "history": [],
+    "recurrence": {
+      "basis_n": 1,
+      "official": false,
+      "windows": [
+        {
+          "start": "10-01",
+          "end": "10-15"
+        },
+        {
+          "start": "03-01",
+          "end": "03-15"
+        }
+      ]
+    },
+    "est_year_min": 5000,
+    "est_year_max": 10000,
+    "est_note": "每學期 5,000 元，兩學期",
+    "est_note_en": "NT$5,000 per term, two terms",
+    "doc_tags": [
+      "transcript",
+      "household",
+      "poverty"
+    ],
+    "req_tags": [
+      "school",
+      "no_double"
     ]
   }
 ]

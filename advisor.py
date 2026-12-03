@@ -294,11 +294,11 @@ def build_prompt(open_items, closed_items, profile, lang):
     )
 
 
-def llm_plan(open_items, closed_items, profile, lang, model="qwen2.5:7b", timeout=300):
+def llm_plan(open_items, closed_items, profile, lang, model="gpt-4o-mini", timeout=300):
     return llm.chat([{"role": "user", "content": build_prompt(open_items, closed_items, profile, lang)}], model=model, timeout=timeout, temperature=0.3)
 
 
-def make_plan(result, profile, lang, use_llm=False, model="qwen2.5:7b"):
+def make_plan(result, profile, lang, use_llm=False, model="gpt-4o-mini"):
     """回傳 (文字, 來源, 預估金額)。來源為 'llm' 或 'template'。"""
     open_items, closed_items = split_items(result)
     est_open, est_next = estimate(open_items, profile), estimate(closed_items, profile)

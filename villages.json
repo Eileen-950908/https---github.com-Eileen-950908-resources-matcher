@@ -1,0 +1,836 @@
+[
+  {
+    "id": "village-banqiao-zhongzheng",
+    "name": "板橋區中正里勤學獎助學金",
+    "name_en": "Banqiao Zhongzheng Village Diligent-Study Award",
+    "type": "獎學金",
+    "provider": "新北市政府殯葬管理所回饋金（由里辦公處受理）",
+    "provider_en": "New Taipei City Funeral Management Office reinvestment fund (handled by the village office)",
+    "url": "https://www.mso.ntpc.gov.tw/userfiles/2550500/files/115(%E9%99%84%E4%BB%B67)%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E6%AD%A3%E9%87%8C%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%E5%8F%8A%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf",
+    "source_label": "新北市殯葬管理所公告的辦法與申請書（PDF）",
+    "source_label_en": "Rules and application form posted by the New Taipei City Funeral Management Office (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2026 年辦法",
+    "deadline": "2026-09-15",
+    "deadline_en": "2026-09-15",
+    "amount": "每名 1,000 元",
+    "amount_en": "NT$1,000 each",
+    "summary": "板橋區中正里的大專院校組勤學獎助學金，名額 360 名。限設籍該里滿 1 年的在校大專生，用殯葬回饋金發給。",
+    "summary_en": "Diligent-study award for university students registered in this village of Banqiao District; 360 awards, funded by the funeral-facility reinvestment fund. Requires 1+ year of registration in the village.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "新北市",
+        "district": "板橋區",
+        "name": "中正里",
+        "min_months": 12
+      },
+      "manual_review": [
+        "須設籍該里滿 1 年（自 6/30 回溯、期間不中斷）；遷入者依辦法可免滿 1 年",
+        "大專院校在校生，不含研究所",
+        "辦法沒有成績門檻，但需繳交成績單"
+      ],
+      "manual_review_en": [
+        "Registered in the village for 1+ year counted back from 6/30, without a break; people who moved in may be exempt under the rules",
+        "University or college students; graduate school excluded",
+        "No grade threshold, but you must submit transcripts"
+      ]
+    },
+    "closed": false,
+    "apply_via": "郵寄或親送至里辦公處：新北市板橋區中正路433巷29號2樓（親送每日 10:00–17:00；電話 02-2960-8956）。申請書可到里辦公處或新北市殯葬管理所網站取得。",
+    "apply_via_en": "Mail or deliver to the village office: 2F, No. 29, Ln. 433, Zhongzheng Rd., Banqiao Dist., New Taipei City (in person daily 10:00–17:00; phone 02-2960-8956). The form is at the village office or on the Funeral Management Office website.",
+    "documents": [
+      "勤學獎助學金申請書",
+      "戶口名簿或戶籍謄本影本 1 份",
+      "上下學期成績單（蓋學校印鑑，正本影本亦可；手機或網頁截圖不受理）；部分里也接受加蓋註冊章的學生證影本或在學證明"
+    ],
+    "documents_en": [
+      "Application form",
+      "One copy of the household registration record",
+      "Transcripts for both semesters with the school seal (copies of originals are fine; phone or web screenshots are not accepted); some villages also accept a student ID with registration stamps or an enrollment certificate"
+    ],
+    "history": [
+      {
+        "term": "115 年",
+        "term_en": "2026",
+        "period": "9/1–9/15；補件 10/14 前",
+        "period_en": "9/1–9/15; supplements by 10/14"
+      }
+    ],
+    "pattern": "每年 9 月 1–15 日",
+    "pattern_en": "Every year, 1–15 September",
+    "windows": [
+      {
+        "start": "2026-09-01",
+        "end": "2026-09-15"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 1000,
+    "est_year_max": 1000,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student"
+  },
+  {
+    "id": "village-banqiao-xinsheng",
+    "name": "板橋區新生里勤學獎助學金",
+    "name_en": "Banqiao Xinsheng Village Diligent-Study Award",
+    "type": "獎學金",
+    "provider": "新北市政府殯葬管理所回饋金（由里辦公處受理）",
+    "provider_en": "New Taipei City Funeral Management Office reinvestment fund (handled by the village office)",
+    "url": "https://www.mso.ntpc.gov.tw/userfiles/2550500/files/115(%E9%99%84%E4%BB%B69)%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%96%B0%E7%94%9F%E9%87%8C%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%E5%8F%8A%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf",
+    "source_label": "新北市殯葬管理所公告的辦法與申請書（PDF）",
+    "source_label_en": "Rules and application form posted by the New Taipei City Funeral Management Office (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2026 年辦法",
+    "deadline": "2026-09-15",
+    "deadline_en": "2026-09-15",
+    "amount": "每名 1,000 元",
+    "amount_en": "NT$1,000 each",
+    "summary": "板橋區新生里的大專院校組勤學獎助學金，名額 300 名。限設籍該里滿 1 年的在校大專生，用殯葬回饋金發給。",
+    "summary_en": "Diligent-study award for university students registered in this village of Banqiao District; 300 awards, funded by the funeral-facility reinvestment fund. Requires 1+ year of registration in the village.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "新北市",
+        "district": "板橋區",
+        "name": "新生里",
+        "min_months": 12
+      },
+      "manual_review": [
+        "須設籍該里滿 1 年（自 6/30 回溯、期間不中斷）；遷入者依辦法可免滿 1 年",
+        "大專院校在校生，不含研究所",
+        "辦法沒有成績門檻，但需繳交成績單"
+      ],
+      "manual_review_en": [
+        "Registered in the village for 1+ year counted back from 6/30, without a break; people who moved in may be exempt under the rules",
+        "University or college students; graduate school excluded",
+        "No grade threshold, but you must submit transcripts"
+      ]
+    },
+    "closed": false,
+    "apply_via": "郵寄或親送至里辦公處：新北市板橋區新生街53巷18號（親送每日 10:00–17:00；電話 02-2969-1892 或 0928-436-333）。申請書可到里辦公處或新北市殯葬管理所網站取得。",
+    "apply_via_en": "Mail or deliver to the village office: No. 18, Ln. 53, Xinsheng St., Banqiao Dist., New Taipei City (in person daily 10:00–17:00; phone 02-2969-1892 或 0928-436-333). The form is at the village office or on the Funeral Management Office website.",
+    "documents": [
+      "勤學獎助學金申請書",
+      "戶口名簿或戶籍謄本影本 1 份",
+      "上下學期成績單（蓋學校印鑑，正本影本亦可；手機或網頁截圖不受理）；部分里也接受加蓋註冊章的學生證影本或在學證明"
+    ],
+    "documents_en": [
+      "Application form",
+      "One copy of the household registration record",
+      "Transcripts for both semesters with the school seal (copies of originals are fine; phone or web screenshots are not accepted); some villages also accept a student ID with registration stamps or an enrollment certificate"
+    ],
+    "history": [
+      {
+        "term": "115 年",
+        "term_en": "2026",
+        "period": "9/1–9/15；補件 10/14 前",
+        "period_en": "9/1–9/15; supplements by 10/14"
+      }
+    ],
+    "pattern": "每年 9 月 1–15 日",
+    "pattern_en": "Every year, 1–15 September",
+    "windows": [
+      {
+        "start": "2026-09-01",
+        "end": "2026-09-15"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 1000,
+    "est_year_max": 1000,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student"
+  },
+  {
+    "id": "village-banqiao-jicui",
+    "name": "板橋區吉翠里勤學獎助學金",
+    "name_en": "Banqiao Jicui Village Diligent-Study Award",
+    "type": "獎學金",
+    "provider": "新北市政府殯葬管理所回饋金（由里辦公處受理）",
+    "provider_en": "New Taipei City Funeral Management Office reinvestment fund (handled by the village office)",
+    "url": "https://www.mso.ntpc.gov.tw/userfiles/2550500/files/115(%E9%99%84%E4%BB%B63)%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%90%89%E7%BF%A0%E9%87%8C%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%E5%8F%8A%E7%94%B3%E8%AB%8B%E6%9B%B8(%E6%9B%B4%E6%AD%A3).pdf",
+    "source_label": "新北市殯葬管理所公告的辦法與申請書（PDF）",
+    "source_label_en": "Rules and application form posted by the New Taipei City Funeral Management Office (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2026 年辦法（更正版）",
+    "deadline": "2026-09-15",
+    "deadline_en": "2026-09-15",
+    "amount": "每名 1,500 元",
+    "amount_en": "NT$1,500 each",
+    "summary": "板橋區吉翠里的大專院校組勤學獎助學金，名額 20 名。限設籍該里滿 1 年的在校大專生，用殯葬回饋金發給。",
+    "summary_en": "Diligent-study award for university students registered in this village of Banqiao District; 20 awards, funded by the funeral-facility reinvestment fund. Requires 1+ year of registration in the village.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "新北市",
+        "district": "板橋區",
+        "name": "吉翠里",
+        "min_months": 12
+      },
+      "min_score": 70,
+      "score_strict": false,
+      "manual_review": [
+        "須設籍該里滿 1 年（自 6/30 回溯、期間不中斷）；遷入者依辦法可免滿 1 年",
+        "大專院校在校生，不含研究所",
+        "學業成績 70 分或 1/2 學科乙等以上"
+      ],
+      "manual_review_en": [
+        "Registered in the village for 1+ year counted back from 6/30, without a break; people who moved in may be exempt under the rules",
+        "University or college students; graduate school excluded",
+        "Academic score of 70+, or a grade of 乙 or higher in half of the subjects"
+      ]
+    },
+    "closed": false,
+    "apply_via": "郵寄或親送至里辦公處：新北市板橋區裕民街94巷1弄3號（親送每日 10:00–17:00；電話 02-22565282）。申請書可到里辦公處或新北市殯葬管理所網站取得。",
+    "apply_via_en": "Mail or deliver to the village office: No. 3, Aly. 1, Ln. 94, Yumin St., Banqiao Dist., New Taipei City (in person daily 10:00–17:00; phone 02-22565282). The form is at the village office or on the Funeral Management Office website.",
+    "documents": [
+      "勤學獎助學金申請書",
+      "戶口名簿或戶籍謄本影本 1 份",
+      "上下學期成績單（蓋學校印鑑，正本影本亦可；手機或網頁截圖不受理）；部分里也接受加蓋註冊章的學生證影本或在學證明"
+    ],
+    "documents_en": [
+      "Application form",
+      "One copy of the household registration record",
+      "Transcripts for both semesters with the school seal (copies of originals are fine; phone or web screenshots are not accepted); some villages also accept a student ID with registration stamps or an enrollment certificate"
+    ],
+    "history": [
+      {
+        "term": "115 年",
+        "term_en": "2026",
+        "period": "9/1–9/15；補件 10/14 前",
+        "period_en": "9/1–9/15; supplements by 10/14"
+      }
+    ],
+    "pattern": "每年 9 月 1–15 日",
+    "pattern_en": "Every year, 1–15 September",
+    "windows": [
+      {
+        "start": "2026-09-01",
+        "end": "2026-09-15"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 1500,
+    "est_year_max": 1500,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student"
+  },
+  {
+    "id": "village-banqiao-renchui",
+    "name": "板橋區仁翠里勤學獎助學金",
+    "name_en": "Banqiao Renchui Village Diligent-Study Award",
+    "type": "獎學金",
+    "provider": "新北市政府殯葬管理所回饋金（由里辦公處受理）",
+    "provider_en": "New Taipei City Funeral Management Office reinvestment fund (handled by the village office)",
+    "url": "https://www.mso.ntpc.gov.tw/userfiles/2550500/files/115(%E9%99%84%E4%BB%B61)%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%BB%81%E7%BF%A0%E9%87%8C%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%E5%8F%8A%E7%94%B3%E8%AB%8B%E6%9B%B8(%E6%9B%B4%E6%AD%A3).pdf",
+    "source_label": "新北市殯葬管理所公告的辦法與申請書（PDF）",
+    "source_label_en": "Rules and application form posted by the New Taipei City Funeral Management Office (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2026 年辦法（更正版）",
+    "deadline": "2026-09-15",
+    "deadline_en": "2026-09-15",
+    "amount": "每名 1,500 元",
+    "amount_en": "NT$1,500 each",
+    "summary": "板橋區仁翠里的大專院校組勤學獎助學金，名額 12 名。限設籍該里滿 1 年的在校大專生，用殯葬回饋金發給。",
+    "summary_en": "Diligent-study award for university students registered in this village of Banqiao District; 12 awards, funded by the funeral-facility reinvestment fund. Requires 1+ year of registration in the village.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "新北市",
+        "district": "板橋區",
+        "name": "仁翠里",
+        "min_months": 12
+      },
+      "min_score": 70,
+      "score_strict": false,
+      "manual_review": [
+        "須設籍該里滿 1 年（自 6/30 回溯、期間不中斷）；遷入者依辦法可免滿 1 年",
+        "大專院校在校生，不含研究所",
+        "學業成績 70 分或 1/2 學科乙等以上"
+      ],
+      "manual_review_en": [
+        "Registered in the village for 1+ year counted back from 6/30, without a break; people who moved in may be exempt under the rules",
+        "University or college students; graduate school excluded",
+        "Academic score of 70+, or a grade of 乙 or higher in half of the subjects"
+      ]
+    },
+    "closed": false,
+    "apply_via": "郵寄或親送至里辦公處：新北市板橋區裕民街76巷14號（親送每日 10:00–17:00；電話 02-82521582）。申請書可到里辦公處或新北市殯葬管理所網站取得。",
+    "apply_via_en": "Mail or deliver to the village office: No. 14, Ln. 76, Yumin St., Banqiao Dist., New Taipei City (in person daily 10:00–17:00; phone 02-82521582). The form is at the village office or on the Funeral Management Office website.",
+    "documents": [
+      "勤學獎助學金申請書",
+      "戶口名簿或戶籍謄本影本 1 份",
+      "上下學期成績單（蓋學校印鑑，正本影本亦可；手機或網頁截圖不受理）；部分里也接受加蓋註冊章的學生證影本或在學證明"
+    ],
+    "documents_en": [
+      "Application form",
+      "One copy of the household registration record",
+      "Transcripts for both semesters with the school seal (copies of originals are fine; phone or web screenshots are not accepted); some villages also accept a student ID with registration stamps or an enrollment certificate"
+    ],
+    "history": [
+      {
+        "term": "115 年",
+        "term_en": "2026",
+        "period": "9/1–9/15；補件 10/14 前",
+        "period_en": "9/1–9/15; supplements by 10/14"
+      }
+    ],
+    "pattern": "每年 9 月 1–15 日",
+    "pattern_en": "Every year, 1–15 September",
+    "windows": [
+      {
+        "start": "2026-09-01",
+        "end": "2026-09-15"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 1500,
+    "est_year_max": 1500,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student"
+  },
+  {
+    "id": "village-banqiao-xingfu",
+    "name": "板橋區幸福里勤學獎助學金",
+    "name_en": "Banqiao Xingfu Village Diligent-Study Award",
+    "type": "獎學金",
+    "provider": "新北市政府殯葬管理所回饋金（由里辦公處受理）",
+    "provider_en": "New Taipei City Funeral Management Office reinvestment fund (handled by the village office)",
+    "url": "https://www.mso.ntpc.gov.tw/userfiles/2550500/files/(%E9%99%84%E4%BB%B65)%E6%9D%BF%E6%A9%8B%E5%8D%80%E5%B9%B8%E7%A6%8F%E9%87%8C%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%E5%8F%8A%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf",
+    "source_label": "新北市殯葬管理所公告的辦法與申請書（PDF）",
+    "source_label_en": "Rules and application form posted by the New Taipei City Funeral Management Office (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2025 年辦法（114 年版）",
+    "deadline": "2025-09-15（114 年版；今年版我沒讀到）",
+    "deadline_en": "2025-09-15 (the 2025 notice; this year's was not read)",
+    "amount": "每名 1,500 元",
+    "amount_en": "NT$1,500 each",
+    "summary": "板橋區幸福里的大專院校組勤學獎助學金，名額 25 名。限設籍該里滿 1 年的在校大專生，用殯葬回饋金發給。",
+    "summary_en": "Diligent-study award for university students registered in this village of Banqiao District; 25 awards, funded by the funeral-facility reinvestment fund. Requires 1+ year of registration in the village.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "新北市",
+        "district": "板橋區",
+        "name": "幸福里",
+        "min_months": 12
+      },
+      "min_score": 70,
+      "score_strict": false,
+      "manual_review": [
+        "須設籍該里滿 1 年（自 6/30 回溯、期間不中斷）；遷入者依辦法可免滿 1 年",
+        "大專院校在校生，不含研究所",
+        "學業成績 70 分或 1/2 學科乙等以上"
+      ],
+      "manual_review_en": [
+        "Registered in the village for 1+ year counted back from 6/30, without a break; people who moved in may be exempt under the rules",
+        "University or college students; graduate school excluded",
+        "Academic score of 70+, or a grade of 乙 or higher in half of the subjects"
+      ]
+    },
+    "closed": false,
+    "apply_via": "郵寄或親送至里辦公處：新北市板橋區幸福路44號（親送每日 10:00–17:00；電話 02-22574424）。申請書可到里辦公處或新北市殯葬管理所網站取得。",
+    "apply_via_en": "Mail or deliver to the village office: No. 44, Xingfu Rd., Banqiao Dist., New Taipei City (in person daily 10:00–17:00; phone 02-22574424). The form is at the village office or on the Funeral Management Office website.",
+    "documents": [
+      "勤學獎助學金申請書",
+      "戶口名簿或戶籍謄本影本 1 份",
+      "上下學期成績單（蓋學校印鑑，正本影本亦可；手機或網頁截圖不受理）；部分里也接受加蓋註冊章的學生證影本或在學證明"
+    ],
+    "documents_en": [
+      "Application form",
+      "One copy of the household registration record",
+      "Transcripts for both semesters with the school seal (copies of originals are fine; phone or web screenshots are not accepted); some villages also accept a student ID with registration stamps or an enrollment certificate"
+    ],
+    "history": [
+      {
+        "term": "114 年",
+        "term_en": "2025",
+        "period": "9/1–9/15；補件 10/7 前",
+        "period_en": "9/1–9/15; supplements by 10/7"
+      }
+    ],
+    "pattern": "每年 9 月 1–15 日",
+    "pattern_en": "Every year, 1–15 September",
+    "windows": [
+      {
+        "start": "2025-09-01",
+        "end": "2025-09-15"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 1500,
+    "est_year_max": 1500,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student",
+    "note": "我讀到的是 2025 年（114 年）的辦法，2026 年的版本我沒讀到；日期與名額請以今年公告為準。",
+    "note_en": "I read the 2025 notice, not the 2026 one; check this year's notice for dates and places."
+  },
+  {
+    "id": "village-banqiao-chaoyang",
+    "name": "板橋區朝陽里勤學獎助學金",
+    "name_en": "Banqiao Chaoyang Village Diligent-Study Award",
+    "type": "獎學金",
+    "provider": "新北市政府殯葬管理所回饋金（由里辦公處受理）",
+    "provider_en": "New Taipei City Funeral Management Office reinvestment fund (handled by the village office)",
+    "url": "https://www.mso.ntpc.gov.tw/userfiles/2550500/files/(%E9%99%84%E4%BB%B66)%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%9C%9D%E9%99%BD%E9%87%8C%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%E5%8F%8A%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf",
+    "source_label": "新北市殯葬管理所公告的辦法與申請書（PDF）",
+    "source_label_en": "Rules and application form posted by the New Taipei City Funeral Management Office (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2025 年辦法（114 年版）",
+    "deadline": "2025-09-15（114 年版；今年版我沒讀到）",
+    "deadline_en": "2025-09-15 (the 2025 notice; this year's was not read)",
+    "amount": "每名 1,500 元",
+    "amount_en": "NT$1,500 each",
+    "summary": "板橋區朝陽里的大專院校組勤學獎助學金，名額 18 名。限設籍該里滿 1 年的在校大專生，用殯葬回饋金發給。",
+    "summary_en": "Diligent-study award for university students registered in this village of Banqiao District; 18 awards, funded by the funeral-facility reinvestment fund. Requires 1+ year of registration in the village.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "新北市",
+        "district": "板橋區",
+        "name": "朝陽里",
+        "min_months": 12
+      },
+      "min_score": 70,
+      "score_strict": false,
+      "manual_review": [
+        "須設籍該里滿 1 年（自 6/30 回溯、期間不中斷）；遷入者依辦法可免滿 1 年",
+        "大專院校在校生，不含研究所",
+        "學業成績 70 分或 1/2 學科乙等以上"
+      ],
+      "manual_review_en": [
+        "Registered in the village for 1+ year counted back from 6/30, without a break; people who moved in may be exempt under the rules",
+        "University or college students; graduate school excluded",
+        "Academic score of 70+, or a grade of 乙 or higher in half of the subjects"
+      ]
+    },
+    "closed": false,
+    "apply_via": "郵寄或親送至里辦公處：新北市板橋區四維路269巷16號旁的朝陽里巡守亭（親送每日 10:00–17:00；電話 里長手機 0921620789（公告所列））。申請書可到里辦公處或新北市殯葬管理所網站取得。",
+    "apply_via_en": "Mail or deliver to the village office: Chaoyang Village patrol booth next to No. 16, Ln. 269, Siwei Rd., Banqiao Dist., New Taipei City (in person daily 10:00–17:00; phone 里長手機 0921620789（公告所列）). The form is at the village office or on the Funeral Management Office website.",
+    "documents": [
+      "勤學獎助學金申請書",
+      "戶口名簿或戶籍謄本影本 1 份",
+      "上下學期成績單（蓋學校印鑑，正本影本亦可；手機或網頁截圖不受理）；部分里也接受加蓋註冊章的學生證影本或在學證明"
+    ],
+    "documents_en": [
+      "Application form",
+      "One copy of the household registration record",
+      "Transcripts for both semesters with the school seal (copies of originals are fine; phone or web screenshots are not accepted); some villages also accept a student ID with registration stamps or an enrollment certificate"
+    ],
+    "history": [
+      {
+        "term": "114 年",
+        "term_en": "2025",
+        "period": "9/1–9/15；補件 10/7 前",
+        "period_en": "9/1–9/15; supplements by 10/7"
+      }
+    ],
+    "pattern": "每年 9 月 1–15 日",
+    "pattern_en": "Every year, 1–15 September",
+    "windows": [
+      {
+        "start": "2025-09-01",
+        "end": "2025-09-15"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 1500,
+    "est_year_max": 1500,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student",
+    "note": "我讀到的是 2025 年（114 年）的辦法，2026 年的版本我沒讀到；日期與名額請以今年公告為準。",
+    "note_en": "I read the 2025 notice, not the 2026 one; check this year's notice for dates and places."
+  },
+  {
+    "id": "village-banqiao-gangwei",
+    "name": "板橋區港尾里勤學獎助學金",
+    "name_en": "Banqiao Gangwei Village Diligent-Study Award",
+    "type": "獎學金",
+    "provider": "新北市政府殯葬管理所回饋金（由里辦公處受理）",
+    "provider_en": "New Taipei City Funeral Management Office reinvestment fund (handled by the village office)",
+    "url": "https://www.mso.ntpc.gov.tw/userfiles/2550500/files/(%E9%99%84%E4%BB%B68)%E6%9D%BF%E6%A9%8B%E5%8D%80%E6%B8%AF%E5%B0%BE%E9%87%8C%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%BE%A6%E6%B3%95%E5%8F%8A%E7%94%B3%E8%AB%8B%E6%9B%B8.pdf",
+    "source_label": "新北市殯葬管理所公告的辦法與申請書（PDF）",
+    "source_label_en": "Rules and application form posted by the New Taipei City Funeral Management Office (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "2025 年辦法（114 年版）",
+    "deadline": "2025-09-15（114 年版；今年版我沒讀到）",
+    "deadline_en": "2025-09-15 (the 2025 notice; this year's was not read)",
+    "amount": "每名 1,000 元",
+    "amount_en": "NT$1,000 each",
+    "summary": "板橋區港尾里的大專院校組勤學獎助學金，名額 211 名。限設籍該里滿 1 年的在校大專生，用殯葬回饋金發給。",
+    "summary_en": "Diligent-study award for university students registered in this village of Banqiao District; 211 awards, funded by the funeral-facility reinvestment fund. Requires 1+ year of registration in the village.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "新北市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "新北市",
+        "district": "板橋區",
+        "name": "港尾里",
+        "min_months": 12
+      },
+      "manual_review": [
+        "須設籍該里滿 1 年（自 6/30 回溯、期間不中斷）；遷入者依辦法可免滿 1 年",
+        "大專院校在校生，不含研究所",
+        "需繳交成績單；成績標準我沒讀到，請看原公告"
+      ],
+      "manual_review_en": [
+        "Registered in the village for 1+ year counted back from 6/30, without a break; people who moved in may be exempt under the rules",
+        "University or college students; graduate school excluded",
+        "Transcripts are required; I did not read any grade standard, so check the original notice"
+      ]
+    },
+    "closed": false,
+    "apply_via": "郵寄或親送至里辦公處：新北市板橋區中正路336之1號1樓（港尾里活動中心）（親送每日 10:00–17:00；電話 里長手機 0910120718、0963088691（公告所列））。申請書可到里辦公處或新北市殯葬管理所網站取得。",
+    "apply_via_en": "Mail or deliver to the village office: 1F, No. 336-1, Zhongzheng Rd., Banqiao Dist., New Taipei City (Gangwei Village activity center) (in person daily 10:00–17:00; phone 里長手機 0910120718、0963088691（公告所列）). The form is at the village office or on the Funeral Management Office website.",
+    "documents": [
+      "勤學獎助學金申請書",
+      "戶口名簿或戶籍謄本影本 1 份",
+      "上下學期成績單（蓋學校印鑑，正本影本亦可；手機或網頁截圖不受理）；部分里也接受加蓋註冊章的學生證影本或在學證明"
+    ],
+    "documents_en": [
+      "Application form",
+      "One copy of the household registration record",
+      "Transcripts for both semesters with the school seal (copies of originals are fine; phone or web screenshots are not accepted); some villages also accept a student ID with registration stamps or an enrollment certificate"
+    ],
+    "history": [
+      {
+        "term": "114 年",
+        "term_en": "2025",
+        "period": "9/1–9/15；補件 10/7 前",
+        "period_en": "9/1–9/15; supplements by 10/7"
+      }
+    ],
+    "pattern": "每年 9 月 1–15 日",
+    "pattern_en": "Every year, 1–15 September",
+    "windows": [
+      {
+        "start": "2025-09-01",
+        "end": "2025-09-15"
+      }
+    ],
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-15"
+        }
+      ]
+    },
+    "est_year_min": 1000,
+    "est_year_max": 1000,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student",
+    "note": "我讀到的是 2025 年（114 年）的辦法，2026 年的版本我沒讀到；日期與名額請以今年公告為準。",
+    "note_en": "I read the 2025 notice, not the 2026 one; check this year's notice for dates and places."
+  },
+  {
+    "id": "village-wuri-qianzhu",
+    "name": "臺中市烏日區前竹里獎學金",
+    "name_en": "Taichung Wuri District Qianzhu Village Scholarship",
+    "type": "獎學金",
+    "provider": "臺中市烏日區公所（由前竹里辦公處受理）",
+    "provider_en": "Wuri District Office, Taichung (handled by Qianzhu Village Office)",
+    "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002853",
+    "source_label": "臺中市法規系統：前竹里生育補助暨獎學金設置及實施要點",
+    "source_label_en": "Taichung city law database: Qianzhu Village birth-subsidy and scholarship rules",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "要點 2015 年訂定",
+    "deadline": "每年 9/1–9/30",
+    "deadline_en": "Every year 9/1–9/30",
+    "amount": "大專院校每名 1,500 元",
+    "amount_en": "NT$1,500 each for college students",
+    "summary": "前竹里的獎學金，大專院校學生每名 1,500 元。學生本人或一方家長需在前竹里設籍滿 6 個月並實際居住；大學兩學期平均 75 分以上。每年 9 月受理。",
+    "summary_en": "Qianzhu Village scholarship: NT$1,500 per college student. The student or one parent must be registered and living in the village for 6+ months; average of 75+ in both semesters for university. Accepted every September.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "台中市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "台中市",
+        "district": "烏日區",
+        "name": "前竹里",
+        "min_months": 6
+      },
+      "min_score": 75,
+      "score_strict": true,
+      "manual_review": [
+        "學生本人或一方家長需在前竹里設籍滿 6 個月並實際居住",
+        "大學兩學期成績平均需 75 分以上（進修推廣、學分班、在職班不適用，夜間部正規生可）"
+      ],
+      "manual_review_en": [
+        "The student or one parent must be registered and actually living in Qianzhu Village for 6+ months",
+        "University average of 75+ in both semesters (continuing-education, credit and in-service classes excluded; regular night-division students allowed)"
+      ]
+    },
+    "closed": false,
+    "note": "這是 2015 年訂定的要點，我沒有確認現在是否仍在發放；請向前竹里辦公處或烏日區公所確認。",
+    "note_en": "These rules were issued in 2015; I did not confirm that the award still runs. Check with Qianzhu Village Office or Wuri District Office.",
+    "apply_via": "向前竹里辦公處申請，里辦公處彙整後送烏日區公所撥款。",
+    "apply_via_en": "Apply at Qianzhu Village Office, which forwards approved cases to Wuri District Office for payment.",
+    "documents": [
+      "申請書",
+      "兩學期正式成績單",
+      "戶口名簿影本"
+    ],
+    "documents_en": [
+      "Application form",
+      "Official transcripts for both semesters",
+      "Copy of the household registration record"
+    ],
+    "history": [],
+    "pattern": "每年 9 月 1–30 日",
+    "pattern_en": "Every year, 1–30 September",
+    "recurrence": {
+      "basis_n": 1,
+      "official": true,
+      "windows": [
+        {
+          "start": "09-01",
+          "end": "09-30"
+        }
+      ]
+    },
+    "est_year_min": 1500,
+    "est_year_max": 1500,
+    "est_note": "每名固定金額",
+    "est_note_en": "Fixed amount per student",
+    "doc_tags": [
+      "transcript",
+      "household"
+    ],
+    "req_tags": []
+  },
+  {
+    "id": "village-luzhu-wenbei",
+    "name": "高雄市路竹區文北里高中職、大學學生獎學金",
+    "name_en": "Kaohsiung Luzhu District Wenbei Village Scholarship",
+    "type": "獎學金",
+    "provider": "高雄市路竹區公所（由文北里辦公處受理；經費來自台電電源開發回饋金）",
+    "provider_en": "Luzhu District Office, Kaohsiung (handled by Wenbei Village Office; funded by Taipower assistance funds)",
+    "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/289/relfile/66855/336042/e06ebebb-04b6-49cb-a153-d43ae7e94bd8.pdf",
+    "source_label": "路竹區公所：文北里獎學金實施作業要點（PDF）",
+    "source_label_en": "Luzhu District Office: Wenbei Village scholarship rules (PDF)",
+    "source_type": "official",
+    "extra_sources": [],
+    "updated": "要點 2014 年訂定，2015 年修正",
+    "deadline": "每學期一次，日期以公告為準",
+    "deadline_en": "Once per semester; dates set by announcement",
+    "amount": "大學每人約 1,000–3,000 元（依申請人數調整）",
+    "amount_en": "About NT$1,000–3,000 per university student (adjusted by number of applicants)",
+    "summary": "文北里的獎學金，大學日間部學生依成績排序發給。需設籍並居住文北里滿 6 個月；大學學業平均 75 分以上、操行 80 分以上，任何一科不及格就不能申請。經費來自台電回饋金，可能因經費變動而調整。",
+    "summary_en": "Wenbei Village scholarship for day-division university students, ranked by grades. Needs 6+ months of registration and residence; academic average of 75+, conduct 80+, and no failed subject. Funded by Taipower funds and may be adjusted if funding changes.",
+    "conditions": {
+      "levels": [
+        "大學"
+      ],
+      "max_income_wan": null,
+      "regions": [
+        "高雄市"
+      ],
+      "identities_any": [],
+      "majors": null,
+      "nationalities": [
+        "本國籍"
+      ],
+      "village": {
+        "city": "高雄市",
+        "district": "路竹區",
+        "name": "文北里",
+        "min_months": 6
+      },
+      "min_score": 75,
+      "score_strict": true,
+      "manual_review": [
+        "須設籍並居住文北里滿 6 個月（以公告前一日計）",
+        "大學日間部學生；夜間部、空大、軍警校不適用",
+        "學業平均 75 分以上、操行 80 分以上（或甲等）；任一科不及格不得申請",
+        "依成績排序發給，名額依經費而定"
+      ],
+      "manual_review_en": [
+        "Registered and living in Wenbei Village for 6+ months (counted to the day before the announcement)",
+        "Day-division university students; night, Open University and military/police schools excluded",
+        "Academic average of 75+ and conduct 80+ (or grade A); any failed subject disqualifies",
+        "Ranked by grades; places depend on funding"
+      ]
+    },
+    "closed": false,
+    "note": "辦法是 2014 年訂定、2015 年修正，我沒有確認現在是否仍在發放；金額表我只讀到部分（寫的是大學高年級），請向文北里辦公處或路竹區公所確認。",
+    "note_en": "The rules were issued in 2014 and amended in 2015; I did not confirm that the award still runs. I only read part of the amount table (written for upper-year students), so check with Wenbei Village Office or Luzhu District Office.",
+    "apply_via": "向文北里里長辦公處提出，里辦公處彙整審核後送路竹區公所核定發放。",
+    "apply_via_en": "Submit at Wenbei Village chief's office, which reviews and forwards to Luzhu District Office.",
+    "documents": [
+      "在學證明、學生證影本或畢業證書影本（附正本核對）",
+      "成績單或成績證明（影本須蓋學校印章）",
+      "戶口名簿或戶籍謄本（附正本核對）",
+      "郵局存簿影本（學生或監護人）"
+    ],
+    "documents_en": [
+      "Proof of enrollment, student ID copy or diploma copy (bring originals)",
+      "Transcript with the school seal on copies",
+      "Household registration record or booklet (bring originals)",
+      "Post-office passbook copy (student or guardian)"
+    ],
+    "history": [],
+    "est_year_min": 1000,
+    "est_year_max": 3000,
+    "est_note": "依申請人數調整的區間",
+    "est_note_en": "Range adjusted by number of applicants",
+    "doc_tags": [
+      "transcript",
+      "household",
+      "bank"
+    ],
+    "req_tags": []
+  }
+]

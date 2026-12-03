@@ -119,7 +119,7 @@ def explain_prompt(cl, rows, no_amount, width, cur_max, ref_max, household, lang
             "Do not recommend that anyone hide or reduce income.\n\nDATA:\n" + blob), blob
 
 
-def explain(cl, rows, no_amount, width, cur_max, ref_max, household, lang, model="qwen2.5:7b"):
+def explain(cl, rows, no_amount, width, cur_max, ref_max, household, lang, model="gpt-4o-mini"):
     prompt, blob = explain_prompt(cl, rows, no_amount, width, cur_max, ref_max, household, lang)
     raw = A.ollama_chat([{"role": "user", "content": prompt}], model=model, timeout=120)
     if raw is None:

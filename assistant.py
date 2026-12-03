@@ -113,8 +113,9 @@ def parse_rules(text):
 
 
 # ====================== AI 解析 ======================
-def ollama_chat(messages, model="qwen2.5:7b", json_mode=False, timeout=300, temperature=0.2):
-    return llm.chat(messages, model=model, json_mode=json_mode, timeout=max(timeout, 300), temperature=temperature)
+def ollama_chat(messages, model="gpt-4o-mini", json_mode=False, timeout=120, temperature=0.2):
+    """舊名稱，現在實際呼叫 OpenAI（見 llm.py）。"""
+    return llm.chat(messages, model=model, json_mode=json_mode, timeout=timeout, temperature=temperature)
 
 
 def profile_prompt(text):
@@ -167,7 +168,7 @@ def validate_profile(data):
     return u
 
 
-def parse_profile(text, use_llm=False, model="qwen2.5:7b"):
+def parse_profile(text, use_llm=False, model="gpt-4o-mini"):
     """回傳 (updates, method)。method 為 'ai+rules' 或 'rules'。AI 的結果會被驗證，不合法的值一律丟掉。"""
     updates = parse_rules(text)
     method = "rules"
@@ -262,7 +263,7 @@ def unsupported(text, blob):
     return sorted(bad)
 
 
-def answer(question, history, items, profile, lang, model="qwen2.5:7b"):
+def answer(question, history, items, profile, lang, model="gpt-4o-mini"):
     """回傳 (回答或 None, 不被資料支持的內容清單)。"""
     prompt, ctx = chat_prompt(question, history, items, profile, lang)
     raw = ollama_chat([{"role": "user", "content": prompt}], model=model, timeout=120)

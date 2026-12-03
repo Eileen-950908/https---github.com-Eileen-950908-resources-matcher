@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+ai_tags.json
+resources.json.backup
+recommender.py
+.streamlit/secrets.toml
+secrets.toml
+.env
+*.env

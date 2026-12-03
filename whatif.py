@@ -11,6 +11,8 @@ from matcher import INCOME_BRACKETS, match_all
 HINT = {
     "identity": ("若你確實具備這個身分，可向區公所等單位申請證明；不符合就不要為了申請而勉強。", "If you truly hold this status, you can ask the district office for the certificate; do not stretch the facts to qualify."),
     "grade": ("年級到了才能申請。", "You can apply once you reach that year."),
+    "village": ("取決於你的戶籍所在的里。", "Depends on which village your household is registered in."),
+    "gpa": ("取決於成績；請以學校成績單的數字為準。", "Depends on your grades; use the numbers on your transcript."),
     "income": ("取決於家庭所得，通常無法調整。", "Depends on household income; usually not something you can change."),
     "region": ("取決於戶籍所在地。", "Depends on where your household is registered."),
     "nationality": ("取決於國籍或身分別。", "Depends on nationality or student category."),
@@ -126,7 +128,7 @@ def explain_prompt(nm, info, lang):
             "Finish with one sincere encouraging sentence.\n\nDATA:\n" + blob), blob
 
 
-def explain(nm, info, lang, model="qwen2.5:7b"):
+def explain(nm, info, lang, model="gpt-4o-mini"):
     prompt, blob = explain_prompt(nm, info, lang)
     raw = A.ollama_chat([{"role": "user", "content": prompt}], model=model, timeout=120)
     if raw is None:

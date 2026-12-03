@@ -56,7 +56,7 @@ def classify_prompt(text):
             f"Text:\n\"\"\"\n{text[:1800]}\n\"\"\"\n")
 
 
-def classify_ai(text, model="qwen2.5:7b"):
+def classify_ai(text, model="gpt-4o-mini"):
     raw = A.ollama_chat([{"role": "user", "content": classify_prompt(text)}], model=model, json_mode=True, temperature=0, timeout=90)
     data = A._parse_json(raw)
     if not isinstance(data, dict) or not isinstance(data.get("tags"), list):
@@ -233,7 +233,7 @@ def brief_prompt(tag_rows, a, lang):
             "Use ONLY the JSON below, quote its numbers exactly, do not invent figures, and state that the archetypes are not population-weighted and the database is incomplete.\n\nDATA:\n" + blob), blob
 
 
-def brief_ai(tag_rows, a, lang, model="qwen2.5:7b"):
+def brief_ai(tag_rows, a, lang, model="gpt-4o-mini"):
     prompt, blob = brief_prompt(tag_rows, a, lang)
     raw = A.ollama_chat([{"role": "user", "content": prompt}], model=model, timeout=150)
     return (None, []) if raw is None else (raw, A.unsupported(raw, blob))

@@ -1,16 +1,19 @@
 import json
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import streamlit as st
 
+import ai_ui
 import assistant as A
+import faq as FAQ
+import tagging as TG
 import llm
 import status as S
 import whatif as W
 from advisor import est_range, make_plan, money, name_of, pick, reasons_text
 from i18n import LANGS, label, t
-from matcher import INCOME_BRACKETS, match_all
+from matcher import INCOME_BRACKETS, SCORE_BANDS, band_label, match_all
 from ntu import DEPT_OPTIONS, dept_info
 
 st.set_page_config(page_title="Scholarship & Aid Matcher", page_icon="🎓", layout="wide")
@@ -34,18 +37,8 @@ st.session_state["lang_saved"] = lang
 st.title(t("title", lang))
 st.write(t("intro", lang))
 
+use_llm, model = ai_ui.sidebar(lang)
 with st.sidebar:
-    use_llm = st.toggle(t("ai_toggle", lang), value=False, key="use_llm")
-    model = st.text_input(t("model_label", lang), value="qwen2.5:7b", key="model")
-    if st.button(t("ai_test", lang), key="ai_ping"):
-        with st.spinner("…"):
-            ok, secs, msg = llm.ping(model)
-        if ok:
-            st.success(t("ai_test_ok", lang, s=secs))
-        else:
-            st.error(t("ai_test_fail", lang, e=msg))
-            if llm.hint(msg, lang):
-                st.caption(llm.hint(msg, lang))
     today = st.date_input(t("sim_today", lang), value=date.today(), key="sim_today")
 
 annotated = [S.annotate(r, today) for r in resources]
@@ -59,8 +52,9 @@ with st.sidebar:
 
 # ---------- 用一句話填表 ----------
 def apply_nl():
-    updates, method = A.parse_profile(st.session_state.get("nl_text", ""), use_llm=st.session_state.get("use_llm", False),
-                                      model=st.session_state.get("model", "qwen2.5:7b"))
+    key, _ = ai_ui.apply()   # callback 也要先設定這位使用者的金鑰
+    updates, method = A.parse_profile(st.session_state.get("nl_text", ""), use_llm=bool(st.session_state.get("use_llm", False) and key),
+                                      model=st.session_state.get("model_saved", ai_ui.DEFAULT_MODEL))
     for k, v in A.to_widget_state(updates).items():
         st.session_state[k] = v
     st.session_state["nl_msg"] = (method, updates)
@@ -95,6 +89,8 @@ with st.expander(t("your_profile", lang), expanded=("saved_profile" not in st.se
             income = sel("income", "f_income", list(INCOME_BRACKETS.keys()))
             region = sel("region", "f_region", REGIONS)
             identities = st.multiselect(t("f_identities", lang), IDENTITIES, format_func=lambda v: label("identity", v, lang), key="w_f_identities")
+            grade_val = st.number_input(t("f_grade", lang), min_value=0.0, max_value=100.0, value=None, step=0.1, key="w_f_grade", help=t("f_grade_help", lang))
+            band_pick = st.selectbox(t("f_band", lang), [None] + SCORE_BANDS, format_func=lambda b: t("f_band_none", lang) if b is None else band_label(b, lang), key="w_f_band")
         submitted = st.form_submit_button(t("submit", lang))
 
 if submitted:
@@ -103,7 +99,9 @@ if submitted:
         nationality=nationality, status=status, level=level, year=year,
         major=info["category"] if info else major_pick, school="臺大" if info else "其他",
         college=info["college"] if info else None, dept=info["dept"] if info else None,
-        income=income, region=region, identities=identities)
+        income=income, region=region, identities=identities,
+        avg_score=(grade_val if grade_val is not None and grade_val > 4.3 else None), gpa=(grade_val if grade_val is not None and grade_val <= 4.3 else None),
+        score_range=(list(band_pick) if band_pick is not None and grade_val is None else None))
     st.session_state["ai_plan"] = None
     st.session_state["chat"] = []
     st.session_state["quick"] = None
@@ -126,6 +124,49 @@ def render_sources(items):
     return rows
 
 
+import json as _json
+from pathlib import Path as _Path
+
+
+@st.cache_data
+def load_ai_content():
+    """離線產生的 AI 摘要（build_ai_content.py）；檔案不存在就當作沒有。"""
+    try:
+        return _json.loads((_Path(__file__).parent / "ai_content.json").read_text(encoding="utf-8")).get("items", {})
+    except Exception:
+        return {}
+
+
+AI_LANG_NAMES = {"zh": "中文", "en": "English", "vi": "Tiếng Việt", "id": "Bahasa Indonesia", "th": "ไทย", "ja": "日本語"}
+
+
+def render_ai_summary(r, scope):
+    item = load_ai_content().get(r["id"])
+    if not item:
+        return
+    sums = item.get("summaries", {})
+    codes = [c for c in AI_LANG_NAMES if sums.get(c)]
+    if not codes:
+        return
+    default = lang if lang in codes else codes[0]
+    pick_code = st.selectbox("🤖 " + ("AI 白話摘要語言" if lang == "zh" else "AI plain-language summary"), codes, index=codes.index(default),
+                             format_func=AI_LANG_NAMES.get, key=f"aisum_{scope}_{r['id']}")
+    st.write(sums[pick_code])
+    st.caption(("AI 生成，" + ("已人工檢查" if item.get("reviewed") else "尚未經人工逐筆檢查") + "；金額與期限請以官方公告為準。") if lang == "zh"
+               else ("AI-generated, " + ("human-reviewed" if item.get("reviewed") else "not yet reviewed item by item") + "; confirm amounts and deadlines with the official announcement."))
+
+
+def render_tags(r):
+    docs, reqs, hand = TG.tags_of(r)
+    if not docs and not reqs:
+        return
+    if docs:
+        st.caption(t("tag_docs", lang) + "、".join(TG.label("doc", k, lang) for k in docs))
+    if reqs:
+        st.caption(t("tag_reqs", lang) + "、".join(TG.label("req", k, lang) for k in reqs))
+    st.caption(t("tag_hand", lang) if hand else t("tag_auto", lang))
+
+
 def render_card(r, scope):
     info = r["status_info"]
     with st.container(border=True):
@@ -133,12 +174,14 @@ def render_card(r, scope):
         for line in S.status_lines(info, lang):
             st.markdown(line)
         st.caption(f"{pick(r, 'provider', lang)} · {pick(r, 'amount', lang)}")
+        render_tags(r)
         if r["reasons"]:
             st.caption("⚠️ " + t("verify", lang) + reasons_text(r, lang))
         with st.expander(t("details", lang)):
             if lang == "en" and not r.get("summary_en"):
                 st.caption(t("chinese_only", lang))
             st.write(pick(r, "summary", lang))
+            render_ai_summary(r, scope)
             st.markdown(f"**{t('deadline', lang)}**: {pick(r, 'deadline', lang)}　|　**{t('updated', lang)}**: {r['updated']}")
             if pick(r, "note", lang):
                 st.caption(t("closed_note_label", lang) + pick(r, "note", lang))
@@ -170,6 +213,55 @@ def render_list(items, scope):
         st.rerun()
 
 
+def priority_items(matched, today, limit=6):
+    """正在受理的優先，依離截止日由近到遠；其次是 30 天內即將開始的；最後是隨時可申請的。"""
+    rows = []
+    for r in matched:
+        info = r["status_info"]
+        s = info["state"]
+        if s in ("open", "open_est") and info.get("end"):
+            rows.append((0 if r in result["符合"] else 1, info["end"], r))
+        elif s == "open_unknown_end":
+            rows.append((2, today + timedelta(days=999), r))
+        elif s in ("upcoming", "upcoming_est") and info.get("days") is not None and info["days"] <= 30:
+            rows.append((3, info["start"], r))
+        elif s == "rolling":
+            rows.append((4, today + timedelta(days=9999), r))
+    # 受理中：不論符合與否，都先按截止日排；同日再看符合程度
+    rows.sort(key=lambda x: (x[0] >= 2, x[1], x[0], x[2]["name"]))
+    return [r for _, _, r in rows[:limit]]
+
+
+def render_priority(items):
+    st.markdown(t("prio_intro", lang))
+    if not items:
+        st.info(t("prio_none", lang))
+        return
+    for i, r in enumerate(items, 1):
+        info = r["status_info"]
+        s = info["state"]
+        est = t("prio_est", lang) if s.endswith("_est") else ""
+        if s in ("open", "open_est") and info.get("end"):
+            n = info["days"]
+            when = t("prio_today", lang, d=info["end"].strftime("%m/%d")) if n <= 0 else t("prio_left", lang, n=n, d=info["end"].strftime("%m/%d"))
+        elif s in ("upcoming", "upcoming_est"):
+            when = t("prio_soon", lang, n=info["days"], d=info["start"].strftime("%m/%d"))
+        elif s == "rolling":
+            when = t("prio_rolling", lang)
+        else:
+            when = t("prio_open_end_unknown", lang)
+        fit = "✅" if r in result["符合"] else "❓"
+        with st.container(border=True):
+            st.markdown(f"**{i}. {fit} {name_of(r, lang)}**")
+            st.markdown(f"⏳ **{when}**{est}")
+            st.caption(f"{pick(r, 'provider', lang)} · {pick(r, 'amount', lang)}")
+            if pick(r, "apply_via", lang):
+                st.caption(t("prio_how", lang) + pick(r, "apply_via", lang))
+            if r["reasons"]:
+                st.caption("⚠️ " + t("prio_todo", lang) + reasons_text(r, lang))
+            st.link_button(t("view_source", lang), r["url"], key=f"prio_{i}_{r['id']}")
+
+
 # ---------- 結果 ----------
 if "saved_profile" in st.session_state:
     profile = st.session_state["saved_profile"]
@@ -181,10 +273,34 @@ if "saved_profile" in st.session_state:
     type_pick = f3.selectbox(t("type_all", lang), ["all"] + TYPES, format_func=lambda v: t("type_all", lang) if v == "all" else label("type", v, lang), key="flt_type", label_visibility="collapsed")
     sort_pick = f4.selectbox(t("sort_label", lang), ["fit", "amount", "name"], format_func=lambda v: t(f"sort_{v}", lang), key="flt_sort")
 
+    with st.expander(t("flt_avoid", lang)):
+        av_docs = st.multiselect(t("flt_avoid_docs", lang), list(TG.DOCS), format_func=lambda k: TG.label("doc", k, lang), key="flt_av_docs")
+        av_reqs = st.multiselect(t("flt_avoid_reqs", lang), list(TG.REQS), format_func=lambda k: TG.label("req", k, lang), key="flt_av_reqs")
+
+    AMT_STEPS = [0, 1000, 3000, 5000, 10000, 20000, 50000, 100000, 200000, 500000]
+    am1, am2 = st.columns([4, 2])
+    amt_lo, amt_hi = am1.select_slider(t("flt_amount", lang), options=AMT_STEPS, value=(0, AMT_STEPS[-1]), format_func=lambda v: f"{v:,}" + ("+" if v == AMT_STEPS[-1] else ""), key="flt_amt")
+    amt_unknown = am2.checkbox(t("flt_amount_unknown", lang), value=True, key="flt_amt_unk")
+
+    def amount_ok(r):
+        if (amt_lo, amt_hi) == (0, AMT_STEPS[-1]):
+            return amt_unknown or est_range(r, profile) is not None
+        rng = est_range(r, profile)
+        if rng is None:
+            return amt_unknown
+        top = float("inf") if amt_hi == AMT_STEPS[-1] else amt_hi
+        return rng[1] >= amt_lo and rng[0] <= top
+
+    def avoided(r):
+        d, q_, _ = TG.tags_of(r)
+        return bool(set(d) & set(av_docs)) or bool(set(q_) & set(av_reqs))
+
     def keep(r):
         hay = " ".join([r["name"], r.get("name_en", ""), r.get("provider", "")]).lower()
         return ((not q.strip() or q.strip().lower() in hay)
                 and not (only_open and r["status_info"]["state"] in S.CLOSED_STATES)
+                and not avoided(r)
+                and amount_ok(r)
                 and (type_pick == "all" or r["type"] == type_pick))
 
     def order(items):
@@ -198,9 +314,12 @@ if "saved_profile" in st.session_state:
     n_ok, n_maybe, n_not = (len(shown[k]) for k in ("符合", "可能符合", "不符合"))
     st.caption(t("summary_line", lang, n=n_ok + n_maybe + n_not, a=n_ok, b=n_maybe, c=n_not))
 
-    tabs = st.tabs([f"✅ {t('st_eligible', lang)} ({n_ok})", f"❓ {t('st_maybe', lang)} ({n_maybe})", f"❌ {t('st_not', lang)} ({n_not})",
+    tabs = st.tabs([t("tab_prio", lang), f"✅ {t('st_eligible', lang)} ({n_ok})", f"❓ {t('st_maybe', lang)} ({n_maybe})", f"❌ {t('st_not', lang)} ({n_not})",
                     t("tab_plan", lang), t("tab_time", lang), t("tab_chat", lang), t("tab_src", lang)])
     matched = result["符合"] + result["可能符合"]
+    with tabs[0]:
+        render_priority(priority_items(matched, today))
+    tabs = tabs[1:]
 
     with tabs[0]:
         render_list(shown["符合"], "ok")
@@ -311,21 +430,28 @@ if "saved_profile" in st.session_state:
             question = st.text_input(t("chat_free", lang), label_visibility="collapsed", key="chat_q")
             ask = st.form_submit_button(t("chat_ask", lang))
         if ask and question.strip():
-            if not use_llm:
-                st.warning(t("chat_ai_off", lang))
-            else:
+            ans = bad = None
+            if use_llm:
                 with st.spinner(t("plan_spinner", lang)):
                     ans, bad = A.answer(question.strip(), [(h[0], h[1]) for h in history], matched, profile, lang, model)
                 if ans is None:
-                    st.error(t("chat_fail", lang) + (f"\n\n{llm.LAST['error']}" if llm.LAST.get("error") else ""))
+                    st.warning(t("chat_fail", lang) + (f"（{llm.LAST['error']}）" if llm.LAST.get("error") else ""))
                     if llm.hint(llm.LAST.get("error"), lang):
                         st.caption(llm.hint(llm.LAST.get("error"), lang))
-                else:
-                    history.insert(0, (question.strip(), ans, bad))
+            if ans is None:   # 沒開 AI、沒額度或 AI 失敗：改用不需金鑰的關鍵字問答
+                ans, kind = FAQ.search(question.strip(), matched, load_ai_content(), lang, S.status_lines)
+                bad = "FAQ_" + kind if ans else None
+                if ans is None:
+                    st.info(t("chat_nohit", lang))
+            if ans is not None:
+                history.insert(0, (question.strip(), ans, bad))
         for qn, an, bad in history:
             st.markdown(f"**{t('you', lang)}**: {qn}")
             st.markdown(f"**{t('advisor', lang)}**: {an}")
-            st.caption(t("chat_warn", lang, x="、".join(bad) if lang == "zh" else ", ".join(bad)) if bad else t("chat_ok", lang))
+            if isinstance(bad, str):
+                st.caption(t("chat_" + bad.lower(), lang))
+            else:
+                st.caption(t("chat_warn", lang, x="、".join(bad) if lang == "zh" else ", ".join(bad)) if bad else t("chat_ok", lang))
         if history and st.button(t("chat_clear", lang), key="chat_clear"):
             st.session_state["chat"] = []
             st.rerun()
