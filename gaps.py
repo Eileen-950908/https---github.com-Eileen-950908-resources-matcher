@@ -206,10 +206,10 @@ def brief_data(tag_rows, a, lang):
 def brief_template(tag_rows, a, lang):
     zh = lang == "zh"
     d = brief_data(tag_rows, a, lang)
-    L = ["**排除類型**" if zh else "**Exclusion types**"]
+    L = ["**最常見的限制**" if zh else "**Most common restrictions**"]
     L += [(f"- {x['type']}：{x['share_percent']}% 的項目" if zh else f"- {x['type']}: {x['share_percent']}% of programs") for x in d["top_exclusion_types"]]
-    L += ["", "**覆蓋缺口**" if zh else "**Coverage gaps**"]
-    L.append((f"- 在 {a['n']:,} 種典型學生中，平均每種只有 {d['average_open_programs']} 個目前仍可申請（或日期不明）的項目；{d['share_with_zero_open_programs_percent']}% 完全沒有，{d['share_with_two_or_fewer_percent']}% 只有 2 個以下。" if zh else
+    L += ["", "**哪些人能申請的最少**" if zh else "**Who can apply to the fewest**"]
+    L.append((f"- 在 {a['n']:,} 種虛擬學生中，平均每種只有 {d['average_open_programs']} 個目前仍可申請（或日期不明）的項目；{d['share_with_zero_open_programs_percent']}% 完全沒有，{d['share_with_two_or_fewer_percent']}% 只有 2 個以下。" if zh else
               f"- Across {a['n']:,} archetypal students, the average has only {d['average_open_programs']} programs still open (or with unknown dates); {d['share_with_zero_open_programs_percent']}% have none and {d['share_with_two_or_fewer_percent']}% have two or fewer."))
     w, wo = d["ordinary_undergrad_average_open_programs_in_regions_with_local_program"], d["ordinary_undergrad_average_open_programs_in_regions_without"]
     L.append((f"- 地方性獎學金：我只在 {d['regions_with_a_local_program']} 個縣市找到，另外 {d['regions_without_any_local_program_found']} 個縣市沒找到。普通本國籍大學生在有地方項目的縣市平均 {w} 個，沒有的縣市平均 {wo} 個，差距很小，可能是因為多數地方項目要求低收入戶等身分，沒有這些身分的學生用不到。" if zh else

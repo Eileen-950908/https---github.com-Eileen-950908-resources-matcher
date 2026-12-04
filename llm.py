@@ -16,7 +16,7 @@ from collections import OrderedDict, deque
 from datetime import date
 
 PROVIDERS = {
-    "gemini": {"label": "Google Gemini", "base": "https://generativelanguage.googleapis.com/v1beta/openai", "model": "gemini-2.5-flash"},
+    "gemini": {"label": "Google Gemini", "base": "https://generativelanguage.googleapis.com/v1beta/openai", "model": "gemini-3.5-flash-lite"},
     "openai": {"label": "OpenAI", "base": "https://api.openai.com/v1", "model": "gpt-4o-mini"},
     "custom": {"label": "Custom", "base": "", "model": ""},
 }
@@ -70,7 +70,7 @@ def _base():
 
 
 def redact(s):
-    return re.sub(r"(sk-[A-Za-z0-9_\-]{6,}|AIza[A-Za-z0-9_\-]{10,})", "***", str(s))
+    return re.sub(r"(sk-[A-Za-z0-9_\-]{6,}|AIza[A-Za-z0-9_\-]{10,}|AQ\.[A-Za-z0-9_\-]{20,})", "***", str(s))
 
 
 def _api_message(e):

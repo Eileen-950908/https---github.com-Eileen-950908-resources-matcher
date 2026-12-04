@@ -117,7 +117,11 @@ def sidebar(lang):
                 st.success(T["loaded"].format(n=len(ids)))
             else:
                 st.error(T["load_fail"].format(e=err))
-        use_llm = bool(st.toggle(T["toggle"], value=bool(src == "shared"), key="use_llm", disabled=not key) and key)
+        # 第一次有金鑰（自己貼的或站長共用的）時自動開啟 AI；之後使用者想關就關
+        if key and not st.session_state.get("_ai_had_key"):
+            st.session_state["use_llm"] = True
+        st.session_state["_ai_had_key"] = bool(key)
+        use_llm = bool(st.toggle(T["toggle"], value=bool(key), key="use_llm", disabled=not key) and key)
         if st.button(T["test"], key="ai_ping"):
             with st.spinner("…"):
                 ok, secs, msg = llm.ping(model or None)

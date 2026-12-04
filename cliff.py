@@ -89,16 +89,16 @@ def position(rows, income, width=0):
 def template_text(cl, lang, household, reform_width=0, cur_max=0.0, ref_max=0.0):
     zh = lang == "zh"
     if not cl:
-        return "你這組條件下，沒有找到金額已公布而且有所得上限的項目，所以沒有懸崖。" if zh else "Under these conditions I found no program with both a published amount and an income ceiling, so there is no cliff."
-    lines = ["**斷崖在哪裡**" if zh else "**Where the cliffs are**"]
+        return "你這組條件下，沒有找到「金額已公布、又有所得上限」的項目，所以沒有懸崖。" if zh else "Under these conditions I found no program with both a published amount and an income ceiling, so there is no cliff."
+    lines = ["**哪些地方會突然少拿錢？**" if zh else "**Where do you suddenly lose money?**"]
     for c in cl:
         names = "、".join(name_of(r, lang) for r in c["programs"]) if zh else ", ".join(name_of(r, lang) for r in c["programs"])
-        lines.append((f"- 家庭年所得超過 **{c['threshold']:g} 萬**：一次少領 NT$ {c['drop']:,.0f}（相當於所得每多 NT$ 10,000，少領 NT$ {c['drop']:,.0f}，隱含邊際稅率約 {c['rate'] * 100:,.0f}%）。受影響：{names}" if zh else
-                      f"- Household income above **NT${c['threshold']:g}0,000**: you lose NT$ {c['drop']:,.0f} at once (NT$ {c['drop']:,.0f} for each extra NT$10,000 earned, an implicit marginal tax rate of about {c['rate'] * 100:,.0f}%). Affected: {names}"))
+        lines.append((f"- 家庭年所得**超過 {c['threshold']:g} 萬**時，一次少拿 **NT$ {c['drop']:,.0f}**。換句話說，多賺 1 萬元，反而少拿約 {c['drop']:,.0f} 元（等於被扣了 {c['rate'] * 100:,.0f}% 的稅）。會消失的補助：{names}" if zh else
+                      f"- Once household income is **above NT${c['threshold']:g}0,000**, you lose **NT$ {c['drop']:,.0f}** at once. In other words, earning NT$10,000 more costs you about NT$ {c['drop']:,.0f} (like a {c['rate'] * 100:,.0f}% tax). Aid that disappears: {names}"))
     if reform_width > 0:
-        lines.append(("" if zh else ""))
-        lines.append((f"**逐步退場的改革（{reform_width:g} 萬內線性遞減）**：最大單步損失從 NT$ {cur_max:,.0f} 降到 NT$ {ref_max:,.0f}。" if zh else
-                      f"**Phase-out reform (linear over NT${reform_width:g}0,000)**: the largest single-step loss falls from NT$ {cur_max:,.0f} to NT$ {ref_max:,.0f}."))
+        lines.append("")
+        lines.append((f"**如果改成「慢慢減少」（{reform_width:g} 萬內逐步遞減）**：多賺 1 萬元最多少拿的錢，從 NT$ {cur_max:,.0f} 降到 NT$ {ref_max:,.0f}，就不會有「差一點點就全沒了」的情況。" if zh else
+                      f"**If the aid faded out gradually (over NT${reform_width:g}0,000)**: the most you could lose by earning NT$10,000 more falls from NT$ {cur_max:,.0f} to NT$ {ref_max:,.0f}, so there is no 'just over the line and everything is gone'."))
     return "\n".join(lines)
 
 

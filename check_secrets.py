@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-KEY = re.compile(r"(?:sk-(?:proj-|svcacct-)?[A-Za-z0-9_\-]{20,}|AIza[A-Za-z0-9_\-]{30,})")
+KEY = re.compile(r"(?:sk-(?:proj-|svcacct-)?[A-Za-z0-9_\-]{20,}|AIza[A-Za-z0-9_\-]{30,}|AQ\.[A-Za-z0-9_\-]{30,})")
 SKIP_DIRS = {".venv", "__pycache__", ".git", "node_modules"}
 problems = []
 
