@@ -260,7 +260,9 @@ def match_one(resource, profile):
     if failed:
         return {"status": "不符合", "reasons": failed}
     if unsure:
-        return {"status": "可能符合", "reasons": unsure}
+        # basic_ok：能自動檢查的條件都過了，只剩公告細節（成績、文件、短文等）要自己確認
+        basic_ok = all((u or {}).get("kind") == "manual" for u in unsure)
+        return {"status": "可能符合", "reasons": unsure, "basic_ok": basic_ok}
     return {"status": "符合", "reasons": []}
 
 

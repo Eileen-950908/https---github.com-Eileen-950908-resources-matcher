@@ -117,7 +117,7 @@ REGIONS = [r for r in A.REGIONS if r != "其他"] + ["其他"]
 
 
 def archetypes():
-    combos = [("本國籍", "已在臺就學")] + [(n, s) for n in ("外國籍", "僑生", "港澳生") for s in ("已在臺就學", "尚未來臺")]
+    combos = [("本國籍", "已在臺就學")] + [(n, s) for n in ("外國籍", "僑生", "港澳生") for s in ("已在臺就學",)]
     levels = [("大學", "大三"), ("碩士", "不適用"), ("博士", "不適用")]
     idents = [[], ["低收入戶"], ["原住民"], ["身心障礙"]]
     schools = [("臺大", "電機資訊學院", "電機工程學系"), ("其他", None, None)]
@@ -184,6 +184,40 @@ def analyze(rows, rows_opt=None, resources=None):
         "by_income": group_mean([r for r in rows if r["nationality"] == "本國籍" and r["school"] == "其他" and not r["identities"]], lambda r: r["income"]),
         "foreign_pess": _foreign_in_taiwan(rows), "foreign_opt": _foreign_in_taiwan(rows_opt) if rows_opt else None,
     }
+
+
+def gini(values):
+    """Gini 係數（0＝人人一樣多，越接近 1 越不平均）。全部為 0 時回傳 0。"""
+    v = sorted(max(0.0, float(x)) for x in values)
+    n, tot = len(v), sum(v)
+    if n == 0 or tot == 0:
+        return 0.0
+    return sum((2 * i - n + 1) * x for i, x in enumerate(v)) / (n * tot)
+
+
+def lorenz(values, points=50):
+    """回傳 [(人口累計比例, 申請機會累計比例)]，由少到多排序後內插成 points+1 個點。"""
+    v = sorted(max(0.0, float(x)) for x in values)
+    n, tot = len(v), sum(v)
+    cum = [0.0]
+    for x in v:
+        cum.append(cum[-1] + x)
+    out = []
+    for k in range(points + 1):
+        pos = k / points * n
+        i = int(pos)
+        frac = pos - i
+        y = cum[i] + (cum[min(i + 1, n)] - cum[i]) * frac
+        out.append((k / points, (y / tot) if tot else k / points))
+    return out
+
+
+def implicit_marginal_rates(points):
+    """points＝cliff.curve 的結果（每 1 萬一點）。回傳 [(所得, 多賺 1 萬元所損失的補助 ÷ 1 萬元)]；超過 100% 表示多賺反而更少。"""
+    out = []
+    for a, b in zip(points, points[1:]):
+        out.append((a["income"], max(0.0, a["combined_hi"] - b["combined_hi"]) / 10000.0))
+    return out
 
 
 # ====================== 政策簡報 ======================

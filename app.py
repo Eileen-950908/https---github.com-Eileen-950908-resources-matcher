@@ -23,7 +23,7 @@ resources = json.loads((Path(__file__).parent / "resources.json").read_text(enco
 REGIONS = ["台北市", "新北市", "基隆市", "桃園市", "新竹市", "新竹縣", "苗栗縣", "台中市", "彰化縣", "南投縣", "雲林縣",
            "嘉義市", "嘉義縣", "台南市", "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "台東縣", "澎湖縣", "金門縣", "連江縣", "其他"]
 NATIONALITIES = ["本國籍", "外國籍", "僑生", "港澳生"]
-STATUSES = ["已在臺就學", "尚未來臺"]
+STATUSES = ["已在臺就學"]
 LEVELS = ["大學", "碩士", "博士"]
 YEARS = ["不適用", "大一", "大二", "大三", "大四以上"]
 MAJORS = ["理工", "人文社會", "醫農", "其他"]
@@ -64,6 +64,41 @@ def sel(kind, key, options):
     return st.selectbox(t(key, lang), options, format_func=lambda v: label(kind, v, lang), key=f"w_{key}")
 
 
+# ---------- 範例學生 ----------
+DEMOS = {
+    "d4": dict(nationality="本國籍", status="已在臺就學", level="大學", year="大二", major="人文社會", dept="文學院｜中國文學系", income="50 萬以下",
+               region="台北市", identities=["低收入戶"], grade=None, band=(80, 84)),
+    "d1": dict(nationality="本國籍", status="已在臺就學", level="大學", year="大二", major="理工", dept="其他學校／不在清單中", income="50 萬以下",
+               region="新北市", identities=["低收入戶"], grade=None, band=(80, 84)),
+    "d2": dict(nationality="外國籍", status="已在臺就學", level="大學", year="大三", major="人文社會", dept="其他學校／不在清單中", income="不確定／不想填",
+               region="其他", identities=[], grade=None, band=(85, 89)),
+}
+
+
+def load_demo(k):
+    d = DEMOS[k]
+    for wk, v in dict(w_f_nationality=d["nationality"], w_f_status=d["status"], w_f_level=d["level"], w_f_year=d["year"],
+                      w_f_major=d["major"], w_f_dept=d["dept"], w_f_income=d["income"], w_f_region=d["region"],
+                      w_f_identities=d["identities"], w_f_grade=d["grade"], w_f_band=d["band"]).items():
+        st.session_state[wk] = v
+    _info = dept_info(d["dept"])
+    st.session_state["saved_profile"] = dict(
+        nationality=d["nationality"], status=d["status"], level=d["level"], year=d["year"],
+        major=_info["category"] if _info else d["major"], school="臺大" if _info else "其他",
+        college=_info["college"] if _info else None, dept=_info["dept"] if _info else None,
+        income=d["income"], region=d["region"], identities=d["identities"],
+        avg_score=None, gpa=None, score_range=list(d["band"]))
+    st.session_state["ai_plan"] = None
+    st.session_state["chat"] = []
+    st.session_state["quick"] = None
+
+
+st.markdown(f"**{t('demo_title', lang)}**")
+_dc = st.columns(3)
+for _c, _k in zip(_dc, DEMOS):
+    _c.button(t(f"demo_{_k}", lang), on_click=load_demo, args=(_k,), key=f"demo_btn_{_k}", use_container_width=True)
+
+
 with st.expander(t("your_profile", lang), expanded=("saved_profile" not in st.session_state)):
     st.markdown(f"**{t('nl_title', lang)}**")
     st.text_area("nl", placeholder=t("nl_placeholder", lang), key="nl_text", height=70, label_visibility="collapsed")
@@ -80,7 +115,7 @@ with st.expander(t("your_profile", lang), expanded=("saved_profile" not in st.se
         c1, c2 = st.columns(2)
         with c1:
             nationality = sel("nationality", "f_nationality", NATIONALITIES)
-            status = sel("status", "f_status", STATUSES)
+            status = STATUSES[0]  # 尚未來臺的學生不在本系統服務範圍
             level = sel("level", "f_level", LEVELS)
             year = sel("year", "f_year", YEARS)
             dept = st.selectbox(t("f_dept", lang), DEPT_OPTIONS, format_func=lambda v: label("dept", v, lang), key="w_f_dept")
@@ -170,7 +205,7 @@ def render_tags(r):
 def render_card(r, scope):
     info = r["status_info"]
     with st.container(border=True):
-        st.markdown(f"**{name_of(r, lang)}**　`{label('type', r['type'], lang)}`")
+        st.markdown(f"**{name_of(r, lang)}**　`{label('type', r['type'], lang)}`" + (f"　{t('basic_badge', lang)}" if r.get("basic_ok") else ""))
         for line in S.status_lines(info, lang):
             st.markdown(line)
         st.caption(f"{pick(r, 'provider', lang)} · {pick(r, 'amount', lang)}")
@@ -220,7 +255,7 @@ def priority_items(matched, today, limit=6):
         info = r["status_info"]
         s = info["state"]
         if s in ("open", "open_est") and info.get("end"):
-            rows.append((0 if r in result["符合"] else 1, info["end"], r))
+            rows.append((0 if (r in result["符合"] or r.get("basic_ok")) else 1, info["end"], r))
         elif s == "open_unknown_end":
             rows.append((2, today + timedelta(days=999), r))
         elif s in ("upcoming", "upcoming_est") and info.get("days") is not None and info["days"] <= 30:
@@ -250,7 +285,7 @@ def render_priority(items):
             when = t("prio_rolling", lang)
         else:
             when = t("prio_open_end_unknown", lang)
-        fit = "✅" if r in result["符合"] else "❓"
+        fit = "✅" if r in result["符合"] else ("☑️" if r.get("basic_ok") else "❓")
         with st.container(border=True):
             st.markdown(f"**{i}. {fit} {name_of(r, lang)}**")
             st.markdown(f"⏳ **{when}**{est}")
@@ -308,11 +343,20 @@ if "saved_profile" in st.session_state:
             return sorted(items, key=lambda r: -((est_range(r, profile) or (0, 0))[1]))
         if sort_pick == "name":
             return sorted(items, key=lambda r: name_of(r, lang))
-        return sorted(items, key=lambda r: S.sort_key(r["status_info"]))
+        return sorted(items, key=lambda r: (0 if r.get("basic_ok") else 1, S.sort_key(r["status_info"])))
 
     shown = {k: order([r for r in result[k] if keep(r)]) for k in result}
     n_ok, n_maybe, n_not = (len(shown[k]) for k in ("符合", "可能符合", "不符合"))
+    n_basic = sum(1 for r in shown["可能符合"] if r.get("basic_ok"))
     st.caption(t("summary_line", lang, n=n_ok + n_maybe + n_not, a=n_ok, b=n_maybe, c=n_not))
+    if n_ok:
+        st.info(t("mean_ok", lang, a=n_ok))
+    elif n_maybe:
+        st.info(t("mean_maybe", lang, b=n_maybe))
+        if n_basic:
+            st.success(t("mean_basic", lang, k=n_basic))
+    else:
+        st.info(t("mean_none", lang))
 
     tabs = st.tabs([t("tab_prio", lang), f"✅ {t('st_eligible', lang)} ({n_ok})", f"❓ {t('st_maybe', lang)} ({n_maybe})", f"❌ {t('st_not', lang)} ({n_not})",
                     t("tab_plan", lang), t("tab_time", lang), t("tab_chat", lang), t("tab_src", lang)])
@@ -363,18 +407,7 @@ if "saved_profile" in st.session_state:
     # ----- 申請計畫 -----
     with tabs[3]:
         sig = json.dumps([profile, lang, str(today), model], ensure_ascii=False, sort_keys=True, default=str)
-        tpl, _, est_open, est_next = make_plan(result, profile, lang, use_llm=False)
-        st.markdown(f"**{t('est_title', lang)}**")
-        cols = st.columns(2)
-        for col, est, key in ((cols[0], est_open, "est_open"), (cols[1], est_next, "est_next")):
-            with col:
-                st.caption(t(key, lang))
-                if est["per"]:
-                    st.metric(t("est_single", lang), money(est["single_best"]))
-                    st.metric(t("est_combined", lang), money(est["combined_upper"]))
-                else:
-                    st.write(t("est_none", lang))
-        st.caption(t("est_caveat", lang))
+        tpl, _, _, _ = make_plan(result, profile, lang, use_llm=False)
         if st.button(t("plan_ai_btn", lang), key="plan_ai"):
             if not use_llm:
                 st.warning(t("plan_ai_off", lang))
@@ -444,14 +477,17 @@ if "saved_profile" in st.session_state:
                 if ans is None:
                     st.info(t("chat_nohit", lang))
             if ans is not None:
-                history.insert(0, (question.strip(), ans, bad))
-        for qn, an, bad in history:
+                cites = [(name_of(r, lang), r["url"]) for r in A.cited_items(ans, matched, lang)] if not isinstance(bad, str) else []
+                history.insert(0, (question.strip(), ans, bad, cites))
+        for qn, an, bad, *rest in history:
             st.markdown(f"**{t('you', lang)}**: {qn}")
             st.markdown(f"**{t('advisor', lang)}**: {an}")
             if isinstance(bad, str):
                 st.caption(t("chat_" + bad.lower(), lang))
             else:
                 st.caption(t("chat_warn", lang, x="、".join(bad) if lang == "zh" else ", ".join(bad)) if bad else t("chat_ok", lang))
+                if rest and rest[0]:
+                    st.caption(t("cite_head", lang) + "；".join(f"[{n}]({u})" for n, u in rest[0]))
         if history and st.button(t("chat_clear", lang), key="chat_clear"):
             st.session_state["chat"] = []
             st.rerun()

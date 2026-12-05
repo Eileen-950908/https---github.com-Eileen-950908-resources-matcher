@@ -30,6 +30,9 @@ L = {
         "s3": "2. 哪一種學生能申請的最少？", "s3_run": "▶ 開始計算", "s3_note": "我們設計了 {n} 種「虛擬學生」（不同國籍、學制、身分、戶籍、所得…的各種組合），讓每一種學生去比對資料庫，數數看他現在還能申請（或日期不明）幾個項目。按下面的按鈕開始，大約需要幾秒。", "s3_wait": "計算中…",
         "k_mean": "每種學生平均能申請", "k_zero": "完全沒有可申請項目的比例", "k_le2": "只有 2 個以下的比例", "reg": "一般本國籍大學生：住在各縣市，平均能申請幾個", "grp": "哪些類型的學生能申請的最少（由少到多）",
         "ident": "有特殊身分（例如低收入戶、原住民）的影響", "inc": "家庭所得高低的影響", "foreign": "已在臺就學的外籍生、僑生、港澳生：大約能申請 {a:.1f} 到 {b:.1f} 個。數字小是假設「沒寫國籍限制的項目只給本國籍」，數字大是假設「沒寫就是人人可申請」，真實情況在兩者之間。",
+        "lz_h": "取得機會的不平等（洛倫茲曲線與 Gini）", "lz_eq": "完全平等", "lz_cur": "實際（各類虛擬學生）", "lz_x": "學生類型累計比例（由能申請最少排起）", "lz_y": "可申請項目累計比例",
+        "lz_g": "Gini 係數", "lz_say": "曲線離對角線越遠，代表「可申請的機會」越集中在少數類型的學生。這裡把每種虛擬學生當作一個人，Gini ＝ **{g:.2f}**；最少的那一半類型，合計只握有 **{h:.0f}%** 的申請機會。",
+        "lz_warn": "⚠️ 這是示意，不是真實人口的 Gini：虛擬學生是我們列舉的各種組合，**沒有依各類學生的實際人數加權**，所以不能說「全台灣學生的不平等程度是這個數字」。它的用途是比較「機會分布有多不均」的概念，並看出哪些類型落在底部。",
         "group": "學生類型", "avg": "平均可申請幾個", "zero": "完全沒有的比例", "region": "縣市",
         "s4": "3. 一頁重點（政策簡報）", "brief_ai": "🤖 請 AI 寫成更好讀的簡報", "brief_fail": "AI 沒有回應。請檢查左側的金鑰與模型設定（和主頁同一組設定）。", "ai_need": "請先在左側貼上你的 AI 金鑰（例如 Gemini）並開啟「用 AI 產生申請計畫」；設定和主頁共用，貼一次就好。", "brief_warn": "⚠️ 這份簡報含有資料裡找不到的內容：{x}。請以上面的數字為準。",
         "brief_ok": "已核對：簡報裡的數字都出現在計算結果中。", "brief_dl": "下載簡報（Markdown 檔）", "model": "模型名稱", "today": "今天的日期", "need_run": "請先按上面的「開始計算」，下面的重點才會出現。",
@@ -47,6 +50,9 @@ L = {
         "s3": "2. Who can apply to the fewest programs?", "s3_run": "Compute coverage gaps", "s3_note": "Matches {n} archetypal students (nationality/category, status, level, special category, registered residence, NTU or not, income) and counts the programs each can still apply for (open or with unknown dates).", "s3_wait": "Computing…",
         "k_mean": "Average programs per archetype", "k_zero": "Share with no program", "k_le2": "Share with two or fewer", "reg": "Ordinary Taiwanese undergraduate: average open programs by county/city", "grp": "Average open programs by nationality / status / level",
         "ident": "Effect of special categories (Taiwanese, non-NTU)", "inc": "Effect of household income (Taiwanese, non-NTU, no special category)", "foreign": "International, overseas Chinese and HK/Macau students already in Taiwan: {a:.1f} under the conservative assumption, {b:.1f} under the optimistic one (reality lies in between)",
+        "lz_h": "Inequality of access (Lorenz curve and Gini)", "lz_eq": "Perfect equality", "lz_cur": "Actual (archetypal students)", "lz_x": "Cumulative share of student types (fewest options first)", "lz_y": "Cumulative share of open programs",
+        "lz_g": "Gini coefficient", "lz_say": "The further the curve bows from the diagonal, the more access is concentrated in a few student types. Treating each archetype as one person, Gini = **{g:.2f}**; the bottom half of types together hold only **{h:.0f}%** of the access.",
+        "lz_warn": "⚠️ Illustrative, not a population Gini: archetypes are combinations we enumerated and are **not weighted by how many real students each represents**, so this is not the inequality of all students in Taiwan. It shows how uneven access is and which types sit at the bottom.",
         "group": "Group", "avg": "Average programs", "zero": "Share with none", "region": "County/city",
         "s4": "3. One-page summary (policy brief)", "brief_ai": "🤖 Ask AI to write a policy brief", "brief_fail": "The AI did not respond. Check the API key, balance and model name in the sidebar.", "ai_need": "Paste your AI key (e.g. Gemini) in the sidebar and turn AI on first; the settings are shared with the main page.", "brief_warn": "⚠️ This brief contains items not found in the data: {x}. Rely on the numbers above.",
         "brief_ok": "Checked: every number in the brief appears in the computed results.", "brief_dl": "Download the brief (Markdown)", "model": "Model name", "today": "Today's date", "need_run": "Press “Compute coverage gaps” above first.",
@@ -140,9 +146,9 @@ st.caption(T["s3_note"].format(n=f"{n_arch:,}"))
 if st.button(T["s3_run"], key="gp_cov"):
     with st.spinner(T["s3_wait"]):
         rows, rows_opt = G.coverage(annotated), G.coverage(annotated, assume_open=True)
-        st.session_state["gp_cache"] = (str(today), G.analyze(rows, rows_opt, resources))
+        st.session_state["gp_cache"] = (str(today), G.analyze(rows, rows_opt, resources), [r["n_now"] for r in rows])
 cache = st.session_state.get("gp_cache")
-if cache and cache[0] == str(today):
+if cache and len(cache) > 2 and cache[0] == str(today):
     a = cache[1]
     k1, k2, k3 = st.columns(3)
     k1.metric(T["k_mean"], f"{a['mean_now']:.1f}")
@@ -151,6 +157,16 @@ if cache and cache[0] == str(today):
     worst = sorted(a["by_group"].items(), key=lambda kv: kv[1]["mean"])[:2]
     st.success(T["says"].format(n=f"{a['n']:,}", m=a["mean_now"], z=a["zero_share"] * 100, l=a["le2_share"] * 100,
                                 w=("；" if zh else "; ").join(f"{(', ' if not zh else '、').join(k)}（{v['mean']:.1f}）" for k, v in worst)))
+    vals = cache[2]
+    st.subheader(T["lz_h"])
+    lz = G.lorenz(vals, 50)
+    st.line_chart(pd.DataFrame({T["lz_cur"]: [y * 100 for _, y in lz], T["lz_eq"]: [x * 100 for x, _ in lz]}, index=[round(x * 100) for x, _ in lz]))
+    g1 = G.gini(vals)
+    half = next(y for x, y in lz if x >= 0.5)
+    st.caption(f"{T['lz_x']} → {T['lz_y']} (%)")
+    st.metric(T["lz_g"], f"{g1:.2f}")
+    st.markdown(T["lz_say"].format(g=g1, h=half * 100))
+    st.warning(T["lz_warn"])
     reg = sorted(a["by_region"].items(), key=lambda kv: kv[1]["mean"])
     st.subheader(T["reg"])
     st.bar_chart(pd.DataFrame({T["avg"]: [v["mean"] for k, v in reg]}, index=[k for k, v in reg]))

@@ -27,6 +27,14 @@ _lock = threading.Lock()
 _cache = OrderedDict()
 _recent = deque()
 _daily = {"day": None, "n": 0}
+# 全站累計用量（只記次數、秒數、token 數；不記任何問題或回答內容，也不記金鑰）
+STATS = {"calls": 0, "cache_hits": 0, "errors": 0, "api_calls": 0, "seconds": 0.0, "prompt_tokens": 0, "completion_tokens": 0}
+
+
+def _stat(**kw):
+    with _lock:
+        for k, v in kw.items():
+            STATS[k] += v
 
 
 class _Last:
@@ -95,6 +103,7 @@ def _request(path, body=None, method="POST", timeout=120):
 
 
 def _fail(message, t0):
+    STATS["errors"] += 1
     LAST["error"] = redact(message)
     LAST["seconds"] = time.time() - t0
     LAST["cached"] = False
@@ -130,6 +139,7 @@ def _cache_key(model, messages, json_mode, temperature):
 def chat(messages, model=None, json_mode=False, timeout=120, temperature=0.2, num_ctx=None):
     """回傳回答文字；失敗回傳 None，原因寫在 LAST['error']。num_ctx 只是為了相容舊程式，這裡不使用。"""
     t0, LAST["error"], LAST["cached"] = time.time(), None, False
+    _stat(calls=1)
     provider = getattr(_ctx, "provider", "openai")
     model = model or PROVIDERS.get(provider, PROVIDERS["openai"])["model"]
     if not getattr(_ctx, "key", ""):
@@ -141,6 +151,7 @@ def chat(messages, model=None, json_mode=False, timeout=120, temperature=0.2, nu
         if hit and time.time() - hit[0] < LIMITS["cache_ttl"]:
             _cache.move_to_end(ck)
             LAST["seconds"], LAST["cached"] = 0.0, True
+            STATS["cache_hits"] += 1
             return hit[1]
     if getattr(_ctx, "shared", False):
         err = _reserve_shared()
@@ -160,6 +171,8 @@ def chat(messages, model=None, json_mode=False, timeout=120, temperature=0.2, nu
             data = _request("/chat/completions", body, timeout=timeout)
             text = (data["choices"][0]["message"].get("content") or "").strip()
             LAST["seconds"] = time.time() - t0
+            u = data.get("usage") or {}
+            _stat(api_calls=1, seconds=LAST["seconds"], prompt_tokens=int(u.get("prompt_tokens") or 0), completion_tokens=int(u.get("completion_tokens") or 0))
             if not text:
                 LAST["error"] = "模型回傳了空白內容（推理模型可能把額度都花在思考上）"
                 return None

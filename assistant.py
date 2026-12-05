@@ -11,7 +11,7 @@ import status as S
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
 NATIONALITIES = ["本國籍", "外國籍", "僑生", "港澳生"]
-STATUSES = ["已在臺就學", "尚未來臺"]
+STATUSES = ["已在臺就學"]
 LEVELS = ["大學", "碩士", "博士"]
 YEARS = ["不適用", "大一", "大二", "大三", "大四以上"]
 IDENTITIES = ["原住民", "身心障礙", "低收入戶", "中低收入戶", "特殊境遇家庭", "新住民子女"]
@@ -68,9 +68,7 @@ def parse_rules(text):
         u["nationality"] = "港澳生"
     elif re.search(r"外籍|外國|international student|foreign|不是台灣人|非台灣", tl):
         u["nationality"] = "外國籍"
-    if re.search(r"尚未來台|還沒來台|準備來台|想來台|申請來台|from abroad|planning to (study|come)|want to study in taiwan|will study in taiwan|apply(ing)? to (study )?in taiwan", tl):
-        u["status"] = "尚未來臺"
-    elif re.search(r"已在台|在台(?:灣)?(?:就讀|念書|唸書|讀書|求學|留學)|目前就讀|正在就讀|currently (studying|enrolled)", tl):
+    if re.search(r"已在台|在台(?:灣)?(?:就讀|念書|唸書|讀書|求學|留學)|目前就讀|正在就讀|currently (studying|enrolled)", tl):
         u["status"] = "已在臺就學"
     if re.search(r"博士|phd|doctoral|doctorate", tl):
         u["level"] = "博士"
@@ -125,7 +123,6 @@ def profile_prompt(text):
         '"dept_text": string|null, "region": string|null, "income_wan": number|null, "identities": []}\n'
         "Rules: use ONLY what the text says; if not stated use null (or []). Never guess.\n"
         f"nationality in {NATIONALITIES} (外國籍 = non-Taiwanese excluding Hong Kong/Macau/Mainland). status in {STATUSES} "
-        "(尚未來臺 = still abroad, planning to apply to study in Taiwan). "
         f"level in {LEVELS}. year in {YEARS} (only for bachelor's students). "
         "dept_text = the department or major name exactly as the student wrote it. "
         f"region = where their household is registered, one of {REGIONS}. income_wan = household yearly income in units of NT$10,000. "
@@ -194,9 +191,6 @@ def to_widget_state(u):
         w["w_f_dept"] = u["dept"]
     if u.get("nationality") in ("外國籍", "僑生", "港澳生") and "region" not in u:
         w["w_f_region"] = "其他"
-    if u.get("status") == "尚未來臺":
-        w["w_f_year"] = "不適用"
-        w.setdefault("w_f_dept", ntu.NONE)
     return w
 
 
@@ -261,6 +255,16 @@ def unsupported(text, blob):
         if len(n) >= 4 and not re.fullmatch(r"20\d\d", n) and n not in blob_n:
             bad.add(m.group(0))
     return sorted(bad)
+
+
+def cited_items(text, items, lang="zh"):
+    """回答實際提到哪幾筆資料：名稱或網址出現在回答裡就算（程式比對，不靠 AI 自述）。"""
+    out = []
+    for r in items:
+        names = {name_of(r, "zh"), name_of(r, "en"), r.get("name", "")}
+        if any(n and n in text for n in names) or (r.get("url") and r["url"] in text):
+            out.append(r)
+    return out
 
 
 def answer(question, history, items, profile, lang, model="gpt-4o-mini"):
